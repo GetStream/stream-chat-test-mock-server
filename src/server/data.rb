@@ -28,7 +28,7 @@ end
 
 def test_asset(type)
   assets = {
-    'image' => 'https://vignette.wikia.nocookie.net/starwars/images/2/20/LukeTLJ.jpg',
+    'image' => 'https://raw.githubusercontent.com/GetStream/stream-chat-test-mock-server/main/src/assets/file.png',
     'video' => 'https://raw.githubusercontent.com/GetStream/stream-chat-test-mock-server/main/src/assets/video.mp4',
     'file' => 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf'
   }
