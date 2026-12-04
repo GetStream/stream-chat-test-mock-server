@@ -70,6 +70,7 @@
         "automod_thresholds": {
         },
         "skip_last_msg_update_for_system_msgs": true,
+        "voice_transcription": false,
         "commands": [
           {
             "name": "giphy",
