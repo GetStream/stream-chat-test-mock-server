@@ -33,6 +33,7 @@ def broadcast_reminder_event(type, reminder)
     'created_at' => unique_date,
     'cid' => reminder['channel_cid'],
     'message_id' => reminder['message_id'],
+    'user_id' => reminder['user_id'],
     'user' => current_user,
     'reminder' => reminder
   )
