@@ -7,17 +7,35 @@ SCHEDULED_MESSAGES_MAX_LEAD_SECONDS = 120 * 86_400
 SCHEDULED_MESSAGES_MAX_PER_USER = 100
 SCHEDULED_MESSAGES_PAGE_LIMIT = 100
 SCHEDULED_MESSAGES_DEFAULT_PAGE_LIMIT = 20
+SCHEDULED_MESSAGE_CHANNEL_MEMBER_LIMIT = 4
 
 def reset_scheduled_messages
   $scheduled_messages = []
-  $sent_scheduled_message_ids = []
-  $canceled_scheduled_message_ids = []
+  # The ids of the scheduled messages that were sent or canceled, with the id of their owner.
+  $sent_scheduled_message_owners = {}
+  $canceled_scheduled_message_owners = {}
   $scheduled_messages_enabled = true
   $scheduled_messages_channel_limit = 10
+  $scheduled_messages_config_limit = 10
 end
 
 def find_scheduled_message(id)
   $scheduled_messages.detect { |scheduled| scheduled['id'] == id }
+end
+
+# The scheduled message as a response or an event carries it: with `message.quoted_message`, the
+# message `quoted_message_id` names, read when it is sent, as the backend does. It is absent when
+# the mock no longer has that message or it is in another channel; a soft deleted one comes as
+# deleted. Like the backend, the quote comes without its own quote. The summary of its channel is
+# in `channel`, except inside the `scheduled_messages` of its own channel.
+def scheduled_message_payload(scheduled, with_channel: true)
+  channel = with_channel && scheduled_message_channel(scheduled['cid'])
+  payload = channel ? scheduled.merge('channel' => channel) : scheduled
+  quoted_id = scheduled.dig('message', 'quoted_message_id')
+  quoted = quoted_id && find_message_by_id(quoted_id)
+  return payload unless quoted && quoted['cid'] == scheduled['cid']
+
+  payload.merge('message' => scheduled['message'].merge('quoted_message' => quoted.except('quoted_message')))
 end
 
 def pending_scheduled_message?(scheduled)
@@ -74,11 +92,28 @@ def scheduled_message_not_editable_error(id)
   )
 end
 
-# Only the app user's own scheduled messages can be changed; any other id is not found.
+def scheduled_message_already_sent_error(id)
+  scheduled_message_error(
+    code: 123, reason: 'scheduled_message_already_sent', message: "scheduled message ID #{id} was already sent"
+  )
+end
+
+def scheduled_message_canceled_error(id)
+  scheduled_message_error(
+    code: 124, reason: 'scheduled_message_canceled', message: "scheduled message #{id} was canceled"
+  )
+end
+
+# Only the app user's own scheduled messages can be changed. Like the backend, an id of the app
+# user that was already sent or canceled says so, and any other id is not found, so a client
+# can't learn that another user's id exists.
 def own_scheduled_message(id)
   scheduled = find_scheduled_message(id)
-  scheduled_message_not_found(id) unless scheduled && scheduled.dig('user', 'id') == current_user['id']
-  scheduled
+  return scheduled if scheduled && scheduled.dig('user', 'id') == current_user['id']
+
+  scheduled_message_already_sent_error(id) if $sent_scheduled_message_owners[id] == current_user['id']
+  scheduled_message_canceled_error(id) if $canceled_scheduled_message_owners[id] == current_user['id']
+  scheduled_message_not_found(id)
 end
 
 def round_up_to_minute(time)
@@ -106,7 +141,7 @@ end
 # The stored content of a scheduled message: the message as the client sent it, without the
 # fields the server sets.
 def scheduled_message_content(message)
-  content = message.reject { |key, _| %w[id cid user created_at updated_at].include?(key) }
+  content = message.reject { |key, _| %w[id cid user created_at updated_at quoted_message].include?(key) }
   content['text'] = content['text'].to_s
   content['custom'] ||= {} if $api_version == :v2
   content
@@ -144,7 +179,7 @@ def store_scheduled_message(id:, cid:, content:, scheduled_at:)
     'created_at' => timestamp,
     'updated_at' => timestamp
   }
-  $canceled_scheduled_message_ids.delete(id)
+  $canceled_scheduled_message_owners.delete(id)
   $scheduled_messages << scheduled
   broadcast_scheduled_message_event('scheduled_message.created', scheduled)
   scheduled
@@ -172,19 +207,11 @@ def schedule_message(json:, channel_id:)
     return scheduled_message_send_response(existing)
   end
 
-  if $sent_scheduled_message_ids.include?(id)
-    scheduled_message_error(
-      code: 123, reason: 'scheduled_message_already_sent', message: "scheduled message ID #{id} was already sent"
-    )
-  end
+  scheduled_message_already_sent_error(id) if $sent_scheduled_message_owners.key?(id)
 
   requested_at = Time.parse(json['scheduled_at'])
   if requested_at <= now
-    if $canceled_scheduled_message_ids.include?(id)
-      scheduled_message_error(
-        code: 124, reason: 'scheduled_message_canceled', message: "scheduled message #{id} was canceled"
-      )
-    end
+    scheduled_message_canceled_error(id) if $canceled_scheduled_message_owners.key?(id)
     return nil
   end
 
@@ -231,7 +258,9 @@ def scheduled_message_send_response(scheduled)
     'created_at' => scheduled['created_at'],
     'updated_at' => scheduled['created_at']
   )
-  { message: message, scheduled_message: scheduled, duration: '7.11ms' }.to_s
+  payload = scheduled_message_payload(scheduled)
+  message['quoted_message'] = payload['message']['quoted_message'] if payload['message']['quoted_message']
+  { message: message, scheduled_message: payload, duration: '7.11ms' }.to_s
 end
 
 # The backend tells only the owner's own connections about a scheduled message.
@@ -242,7 +271,7 @@ def broadcast_scheduled_message_event(type, scheduled, extra = {})
       'created_at' => unique_date,
       'cid' => scheduled['cid'],
       'user' => current_user,
-      'scheduled_message' => scheduled
+      'scheduled_message' => scheduled_message_payload(scheduled)
     }.merge(extra)
   )
 end
@@ -251,7 +280,7 @@ end
 # `message.new`, and removes it from the list.
 def send_scheduled_message(scheduled)
   $scheduled_messages.delete(scheduled)
-  $sent_scheduled_message_ids << scheduled['id']
+  $sent_scheduled_message_owners[scheduled['id']] = scheduled.dig('user', 'id')
   response = post_message(
     message: scheduled['message'].merge('id' => unique_id),
     channel_id: scheduled['cid'].split(':').last
@@ -275,17 +304,23 @@ def sorted_scheduled_messages(cid: nil, statuses: [])
     .sort_by { |scheduled| [pending_scheduled_message?(scheduled) ? 0 : 1, Time.parse(scheduled['scheduled_at'])] }
 end
 
+# The summary of the channel, with its member count and its oldest members, as the backend sends
+# it. Absent when the mock no longer has the channel.
 def scheduled_message_channel(cid)
-  channel = $channel_list['channels'].detect { |c| c['channel']['cid'] == cid }&.dig('channel')
-  return nil unless channel
+  state = $channel_list['channels'].detect { |c| c['channel']['cid'] == cid }
+  return nil unless state
 
+  channel = state['channel']
+  members = state['members'] || []
   image = $api_version == :v2 ? channel.dig('custom', 'image') : channel['image']
   {
     'cid' => cid,
     'type' => channel['type'] || 'messaging',
     'id' => channel['id'],
     'name' => channel_name(channel),
-    'image' => image
+    'image' => image,
+    'member_count' => channel['member_count'],
+    'members' => members.first(SCHEDULED_MESSAGE_CHANNEL_MEMBER_LIMIT)
   }.compact
 end
 
@@ -298,10 +333,7 @@ def query_scheduled_messages(request_body:)
     cid: scheduled_message_filter_values(filter['cid']).first,
     statuses: scheduled_message_filter_values(filter['status'])
   )
-  page = (scheduled_messages[offset, limit] || []).map do |scheduled|
-    channel = scheduled_message_channel(scheduled['cid'])
-    channel ? scheduled.merge('channel' => channel) : scheduled
-  end
+  page = (scheduled_messages[offset, limit] || []).map { |scheduled| scheduled_message_payload(scheduled) }
   response = { scheduled_messages: page, duration: '7.11ms' }
   response[:next] = (offset + limit).to_s if offset + limit < scheduled_messages.count
   response.to_s
@@ -345,7 +377,7 @@ def update_scheduled_message(id:, request_body:)
     scheduled['updated_at'] = unique_date
     broadcast_scheduled_message_event('scheduled_message.updated', scheduled)
   end
-  { scheduled_message: scheduled, duration: '7.11ms' }.to_s
+  { scheduled_message: scheduled_message_payload(scheduled), duration: '7.11ms' }.to_s
 end
 
 # Cancels a scheduled message, or removes a failed one. Allowed while the feature is off.
@@ -353,11 +385,11 @@ def delete_scheduled_message(id:)
   scheduled = own_scheduled_message(id)
   $scheduled_messages.delete(scheduled)
   if pending_scheduled_message?(scheduled)
-    $canceled_scheduled_message_ids << id
+    $canceled_scheduled_message_owners[id] = scheduled.dig('user', 'id')
     scheduled = scheduled.merge('status' => 'canceled', 'updated_at' => unique_date)
   end
   broadcast_scheduled_message_event('scheduled_message.deleted', scheduled)
-  { scheduled_message: scheduled, duration: '7.11ms' }.to_s
+  { scheduled_message: scheduled_message_payload(scheduled), duration: '7.11ms' }.to_s
 end
 
 # Moves the send time to now and sends the message. Allowed while the feature is off.
@@ -369,7 +401,7 @@ def send_scheduled_message_now(id:)
   scheduled['scheduled_at'] = timestamp
   scheduled['updated_at'] = timestamp
   broadcast_scheduled_message_event('scheduled_message.updated', scheduled)
-  response = { scheduled_message: scheduled.dup, duration: '7.11ms' }.to_s
+  response = { scheduled_message: scheduled_message_payload(scheduled), duration: '7.11ms' }.to_s
   send_scheduled_message(scheduled)
   response
 end
@@ -394,14 +426,24 @@ end
 def scheduled_messages_field(cid:, requested:)
   return {} unless requested && $scheduled_messages_enabled
 
-  { 'scheduled_messages' => sorted_scheduled_messages(cid: cid).first(SCHEDULED_MESSAGES_PAGE_LIMIT) }
+  scheduled_messages = sorted_scheduled_messages(cid: cid).first(SCHEDULED_MESSAGES_PAGE_LIMIT)
+  { 'scheduled_messages' => scheduled_messages.map { |scheduled| scheduled_message_payload(scheduled, with_channel: false) } }
 end
 
-# The `schedule-message` capability follows the app flag, like on the backend.
-def apply_schedule_message_capability(channel)
+# The `schedule-message` capability follows the app flag, and the channel config carries the
+# per-channel limit while the feature is on, like on the backend.
+def apply_scheduled_messages_settings(channel)
   capabilities = channel['own_capabilities']
-  return unless capabilities
+  if capabilities
+    capabilities.delete('schedule-message')
+    capabilities << 'schedule-message' if $scheduled_messages_enabled
+  end
+  config = channel['config']
+  return unless config
 
-  capabilities.delete('schedule-message')
-  capabilities << 'schedule-message' if $scheduled_messages_enabled
+  if $scheduled_messages_enabled
+    config['scheduled_messages_max_per_channel'] = $scheduled_messages_config_limit
+  else
+    config.delete('scheduled_messages_max_per_channel')
+  end
 end

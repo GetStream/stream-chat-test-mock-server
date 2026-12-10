@@ -230,6 +230,9 @@
       "automod_thresholds": {
       },
       "skip_last_msg_update_for_system_msgs": true,
+      "voice_transcription": false,
+      "message_delete_window": 0,
+      "message_edit_window": 0,
       "commands": [
         {
           "name": "giphy",
