@@ -49,7 +49,8 @@ def search_all(request_body:)
     failure = $search_all_failures[entity]
     next [entity, { 'error' => { 'code' => failure, 'message' => "#{entity} #{SEARCH_ALL_ERROR_MESSAGES[failure]}" } }] if failure
 
-    # Like the backend, a cursor that does not hold a page restarts the section at the first page.
+    # A cursor that does not hold a page restarts the section at the first page. The backend also adds a
+    # `cursor_rejected` warning then, and rejects the request when every cursor is invalid; the mock does neither.
     offset = [cursors[entity].to_i, 0].max
     section = case entity
               when 'messages'
