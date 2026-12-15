@@ -49,7 +49,8 @@ def search_all(request_body:)
     failure = $search_all_failures[entity]
     next [entity, { 'error' => { 'code' => failure, 'message' => "#{entity} #{SEARCH_ALL_ERROR_MESSAGES[failure]}" } }] if failure
 
-    offset = cursors[entity].to_i
+    # Like the backend, a cursor that does not hold a page restarts the section at the first page.
+    offset = [cursors[entity].to_i, 0].max
     section = case entity
               when 'messages'
                 search_all_messages(query: query, limit: limit, offset: offset, include_members: json['messages_include_members'])
