@@ -22,6 +22,7 @@ require_relative 'helpers/moderation'
 require_relative 'helpers/polls'
 require_relative 'helpers/reminders'
 require_relative 'helpers/scheduled_messages'
+require_relative 'helpers/search_all'
 require_relative 'helpers/threads'
 require_relative 'helpers/v2'
 require_relative 'helpers/timestamps'
@@ -54,6 +55,8 @@ $current_channel_id = Mocks.event_ws['channel_id']
 $health_check = Mocks.health_check.to_s
 $fail_messages = nil
 $fail_uploads = false
+# The sections of POST /search/all that fail, with their error code, set by /fail_search_all.
+$search_all_failures = {}
 $freeze_messages = nil
 $delay_messages = nil
 $forbidden_words = ["wth"]

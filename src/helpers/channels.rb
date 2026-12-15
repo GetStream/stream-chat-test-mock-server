@@ -67,12 +67,15 @@ def sync_channels
   $channel_list.to_s
 end
 
-# The backend excludes hidden channels from a query by default and matches
-# `$autocomplete` search conditions on `name` and `member.user.name`. The tests
-# only need enough of that to prove a channel is matched by its name, so every
-# other condition in the filter keeps being ignored.
+# The backend excludes hidden channels from a query by default, matches
+# `$autocomplete` search conditions on `name` and `member.user.name`, and with
+# `distinct: true` returns the channel whose members are exactly `members`. The
+# tests only need enough of that to prove a channel is matched by its name or its
+# members, so every other condition in the filter keeps being ignored.
 def queried_channels(filter)
   channels = ($channel_list['channels'] || []).reject { |c| c['channel']['hidden'] }
+  distinct_member_ids = distinct_member_ids(filter)
+  channels = channels.select { |c| channel_member_ids(c).sort == distinct_member_ids.sort } if distinct_member_ids
   name_terms = autocomplete_terms(filter, 'name')
   member_terms = autocomplete_terms(filter, 'member.user.name')
   return channels if name_terms.empty? && member_terms.empty?
@@ -83,6 +86,16 @@ def queried_channels(filter)
     name_terms.any? { |term| name.include?(term.downcase) } ||
       member_terms.any? { |term| member_names.any? { |n| n.include?(term.downcase) } }
   end
+end
+
+def distinct_member_ids(filter)
+  return nil unless filter.kind_of?(Hash) && filter['distinct'] == true && filter['members'].kind_of?(Array)
+
+  filter['members'].uniq
+end
+
+def channel_member_ids(channel)
+  (channel['members'] || []).map { |member| member['user_id'] || member.dig('user', 'id') }.compact.uniq
 end
 
 def autocomplete_terms(node, field)
