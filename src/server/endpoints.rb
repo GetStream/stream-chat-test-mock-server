@@ -437,6 +437,13 @@ end
   end
 end
 
+# Search messages, users and channels at once
+['/search/all', '/api/v2/chat/search/all'].each do |search_all_path|
+  post search_all_path do
+    search_all(request_body: request.body.read)
+  end
+end
+
 # Show thread list
 post '/threads' do
   body = request.body.read

@@ -147,6 +147,25 @@ post '/fail_uploads' do
   ''
 end
 
+# Makes sections of POST /search/all fail with their own error, while the other sections load. When every
+# requested section fails, the whole request fails, like on the backend. Each call replaces the previous one.
+### Parameters
+# `entities`: String - Comma-separated sections to fail: messages, users, channels. Empty turns the failures off.
+#                      An unknown section is rejected with a 400
+# `code`: String - The section error code: backend_unavailable, backend_timeout, unsupported or internal_error.
+#                  Default backend_unavailable
+post '/fail_search_all' do
+  code = params[:code] || 'backend_unavailable'
+  halt(400, { message: "unsupported code #{code}" }.to_s) unless SEARCH_ALL_ERROR_MESSAGES.key?(code)
+
+  entities = (params[:entities] || '').split(',').map(&:strip).reject(&:empty?)
+  unknown = entities - SEARCH_ALL_ENTITIES
+  halt(400, { message: "unsupported entities #{unknown.join(', ')}" }.to_s) unless unknown.empty?
+
+  $search_all_failures = entities.to_h { |entity| [entity, code] }
+  ''
+end
+
 post '/freeze_messages' do
   $freeze_messages = true
   ''
