@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "2d7237b1-b51e-45be-9269-0de2c7bf08c8",
+    "id": "a82f8fbf-17d8-43b4-a3ed-5da4e02932f7",
     "text": "/giphy Test",
     "command": "giphy",
     "html": "<p>/giphy Test</p>\n",
@@ -15,10 +15,10 @@
 
       ],
       "created_at": "2022-02-03T15:47:10.148169Z",
-      "updated_at": "2026-08-05T13:13:24.369473Z",
+      "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-09-30T06:06:55.218891771Z",
+      "last_active": "2026-12-17T08:29:56.267287496Z",
       "blocked_user_ids": [
 
       ],
@@ -32,8 +32,8 @@
       {
         "type": "giphy",
         "title": "Test",
-        "title_link": "https://giphy.com/gifs/patrick-star-cornball-CK6wJ7FYJnyo9xLYZC",
-        "thumb_url": "https://media1.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eDJudGRodjdydGQ0OHhnMTFlbDBsY2phemF1dnlwcnQxOW55a2EwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CK6wJ7FYJnyo9xLYZC/giphy.gif",
+        "title_link": "https://giphy.com/gifs/ASUofficial-finals-exam-exams-lChoLVeVhUDYYSOECk",
+        "thumb_url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/giphy.gif",
         "actions": [
           {
             "name": "image_action",
@@ -59,52 +59,52 @@
         ],
         "giphy": {
           "original": {
-            "url": "https://media1.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eDJudGRodjdydGQ0OHhnMTFlbDBsY2phemF1dnlwcnQxOW55a2EwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CK6wJ7FYJnyo9xLYZC/giphy.gif",
-            "width": "480",
-            "height": "354",
-            "size": "1013684",
-            "frames": "24"
+            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/giphy.gif",
+            "width": "580",
+            "height": "1031",
+            "size": "5445771",
+            "frames": "90"
           },
           "fixed_height": {
-            "url": "https://media1.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eDJudGRodjdydGQ0OHhnMTFlbDBsY2phemF1dnlwcnQxOW55a2EwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CK6wJ7FYJnyo9xLYZC/200.gif",
-            "width": "272",
+            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200.gif",
+            "width": "113",
             "height": "200",
-            "size": "317395",
+            "size": "864715",
             "frames": ""
           },
           "fixed_height_still": {
-            "url": "https://media1.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eDJudGRodjdydGQ0OHhnMTFlbDBsY2phemF1dnlwcnQxOW55a2EwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CK6wJ7FYJnyo9xLYZC/200_s.gif",
-            "width": "272",
+            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200_s.gif",
+            "width": "113",
             "height": "200",
-            "size": "31946",
+            "size": "8727",
             "frames": ""
           },
           "fixed_height_downsampled": {
-            "url": "https://media1.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eDJudGRodjdydGQ0OHhnMTFlbDBsY2phemF1dnlwcnQxOW55a2EwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CK6wJ7FYJnyo9xLYZC/200_d.gif",
-            "width": "272",
+            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200_d.gif",
+            "width": "113",
             "height": "200",
-            "size": "85963",
+            "size": "38290",
             "frames": ""
           },
           "fixed_width": {
-            "url": "https://media1.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eDJudGRodjdydGQ0OHhnMTFlbDBsY2phemF1dnlwcnQxOW55a2EwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CK6wJ7FYJnyo9xLYZC/200w.gif",
+            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200w.gif",
             "width": "200",
-            "height": "148",
-            "size": "168947",
+            "height": "356",
+            "size": "1837839",
             "frames": ""
           },
           "fixed_width_still": {
-            "url": "https://media1.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eDJudGRodjdydGQ0OHhnMTFlbDBsY2phemF1dnlwcnQxOW55a2EwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CK6wJ7FYJnyo9xLYZC/200w_s.gif",
+            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200w_s.gif",
             "width": "200",
-            "height": "148",
-            "size": "17723",
+            "height": "356",
+            "size": "15418",
             "frames": ""
           },
           "fixed_width_downsampled": {
-            "url": "https://media1.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eDJudGRodjdydGQ0OHhnMTFlbDBsY2phemF1dnlwcnQxOW55a2EwbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CK6wJ7FYJnyo9xLYZC/200w_d.gif",
+            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200w_d.gif",
             "width": "200",
-            "height": "148",
-            "size": "38771",
+            "height": "356",
+            "size": "81773",
             "frames": ""
           }
         }
@@ -122,9 +122,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:f1cb3448-9597-4860-a530-447f2c6c9916",
-    "created_at": "2026-09-30T06:06:58.351297Z",
-    "updated_at": "2026-09-30T06:06:58.351297Z",
+    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+    "created_at": "2026-12-17T08:29:59.0452Z",
+    "updated_at": "2026-12-17T08:29:59.0452Z",
     "shadowed": false,
     "mentioned_users": [
 
@@ -139,10 +139,10 @@
     "restricted_visibility": [
 
     ],
-    "args": "Test",
     "command_info": {
       "name": "Giphy"
-    }
+    },
+    "args": "Test"
   },
-  "duration": "235.46ms"
+  "duration": "134.12ms"
 }

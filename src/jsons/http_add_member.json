@@ -1,11 +1,11 @@
 {
   "channel": {
-    "id": "f1cb3448-9597-4860-a530-447f2c6c9916",
+    "id": "7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
     "type": "messaging",
-    "cid": "messaging:f1cb3448-9597-4860-a530-447f2c6c9916",
-    "last_message_at": "2026-09-30T06:06:56.805104Z",
-    "created_at": "2026-09-30T06:06:55.565838Z",
-    "updated_at": "2026-09-30T06:06:55.565838Z",
+    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+    "last_message_at": "2026-12-17T08:29:57.747714Z",
+    "created_at": "2026-12-17T08:29:56.682086Z",
+    "updated_at": "2026-12-17T08:29:56.682087Z",
     "created_by": {
       "id": "luke_skywalker",
       "name": "Luke Skywalker",
@@ -16,10 +16,10 @@
 
       ],
       "created_at": "2022-02-03T15:47:10.148169Z",
-      "updated_at": "2026-08-05T13:13:24.369473Z",
+      "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-09-30T06:06:55.218891771Z",
+      "last_active": "2026-12-17T08:29:56.267287496Z",
       "blocked_user_ids": [
 
       ],
@@ -30,7 +30,7 @@
     "member_count": 4,
     "config": {
       "created_at": "2022-04-13T08:56:37.837805Z",
-      "updated_at": "2026-06-17T17:40:49.619769Z",
+      "updated_at": "2026-12-09T22:44:04.893062Z",
       "name": "messaging",
       "typing_events": true,
       "read_events": true,
@@ -51,6 +51,9 @@
       "user_message_reminders": false,
       "shared_locations": false,
       "count_messages": false,
+      "mark_types": [
+        "played"
+      ],
       "message_retention": "infinite",
       "max_message_length": 5000,
       "automod": "AI",
@@ -60,8 +63,8 @@
       },
       "skip_last_msg_update_for_system_msgs": true,
       "voice_transcription": false,
-      "message_delete_window": 0,
       "message_edit_window": 0,
+      "message_delete_window": 0,
       "commands": [
         {
           "name": "giphy",
@@ -81,7 +84,11 @@
           "args": "[@username]",
           "set": "moderation_set"
         }
-      ]
+      ],
+      "scheduled_messages_max_per_channel": 10,
+      "scheduled_messages_max_lead_time_seconds": 10368000,
+      "scheduled_messages_min_lead_time_seconds": 60,
+      "scheduled_messages_max_per_user": 100
     },
     "own_capabilities": [
       "cast-poll-vote",
@@ -104,15 +111,18 @@
       "query-poll-votes",
       "quote-message",
       "read-events",
+      "schedule-message",
       "search-messages",
       "send-custom-events",
       "send-links",
       "send-message",
+      "send-message-mark",
       "send-poll",
       "send-reaction",
       "send-reply",
       "send-typing-events",
       "share-location",
+      "transcribe-voice-message",
       "typing-events",
       "update-channel",
       "update-channel-members",
@@ -120,6 +130,7 @@
       "upload-file"
     ],
     "hidden": false,
+    "blocked": false,
     "name": "Sync Mock Server"
   },
   "members": [
@@ -138,15 +149,15 @@
         "updated_at": "2026-07-28T01:54:15.269523Z",
         "banned": false,
         "online": false,
-        "last_active": "2026-09-29T09:25:58.07768Z",
+        "last_active": "2026-12-15T14:49:13.797448Z",
         "blocked_user_ids": [
 
         ],
         "birthland": "Serenno"
       },
       "status": "member",
-      "created_at": "2026-09-30T06:06:55.570915Z",
-      "updated_at": "2026-09-30T06:06:55.570915Z",
+      "created_at": "2026-12-17T08:29:56.688035Z",
+      "updated_at": "2026-12-17T08:29:56.688035Z",
       "banned": false,
       "shadow_banned": false,
       "role": "member",
@@ -159,24 +170,24 @@
         "id": "lando_calrissian",
         "name": "Lando Calrissian",
         "image": "https://vignette.wikia.nocookie.net/starwars/images/8/8f/Lando_ROTJ.png",
-        "language": "en",
+        "language": "es",
         "role": "user",
         "teams": [
 
         ],
         "created_at": "2022-02-03T16:11:42.156199Z",
-        "updated_at": "2025-12-18T15:17:30.15054Z",
+        "updated_at": "2026-11-06T13:52:10.11129Z",
         "banned": false,
         "online": false,
-        "last_active": "2026-09-28T11:51:11.928904Z",
+        "last_active": "2026-12-15T13:02:41.182656Z",
         "blocked_user_ids": [
 
         ],
         "birthland": "Socorro"
       },
       "status": "member",
-      "created_at": "2026-09-30T06:06:55.570915Z",
-      "updated_at": "2026-09-30T06:06:55.570915Z",
+      "created_at": "2026-12-17T08:29:56.688035Z",
+      "updated_at": "2026-12-17T08:29:56.688035Z",
       "banned": false,
       "shadow_banned": false,
       "role": "member",
@@ -195,18 +206,18 @@
 
         ],
         "created_at": "2022-02-03T15:47:10.148169Z",
-        "updated_at": "2026-08-05T13:13:24.369473Z",
+        "updated_at": "2026-12-07T07:45:47.900288Z",
         "banned": false,
         "online": true,
-        "last_active": "2026-09-30T06:06:55.218891771Z",
+        "last_active": "2026-12-17T08:29:56.267287496Z",
         "blocked_user_ids": [
 
         ],
         "birthland": "Tatooine"
       },
       "status": "member",
-      "created_at": "2026-09-30T06:06:55.570915Z",
-      "updated_at": "2026-09-30T06:06:55.570915Z",
+      "created_at": "2026-12-17T08:29:56.688035Z",
+      "updated_at": "2026-12-17T08:29:56.688035Z",
       "banned": false,
       "shadow_banned": false,
       "role": "owner",
@@ -219,24 +230,24 @@
         "id": "leia_organa",
         "name": "Leia Organa",
         "image": "https://vignette.wikia.nocookie.net/starwars/images/f/fc/Leia_Organa_TLJ.png",
-        "language": "de",
+        "language": "en",
         "role": "user",
         "teams": [
 
         ],
         "created_at": "2022-02-03T15:47:32.25414Z",
-        "updated_at": "2026-04-14T07:37:37.976935Z",
+        "updated_at": "2026-12-07T07:49:18.094845Z",
         "banned": false,
         "online": false,
-        "last_active": "2026-09-29T20:07:02.080155Z",
+        "last_active": "2026-12-17T08:28:35.251407632Z",
         "blocked_user_ids": [
 
         ],
         "birthland": "Polis Massa"
       },
       "status": "member",
-      "created_at": "2026-09-30T06:06:57.292413Z",
-      "updated_at": "2026-09-30T06:06:57.292413Z",
+      "created_at": "2026-12-17T08:29:58.240226Z",
+      "updated_at": "2026-12-17T08:29:58.240226Z",
       "banned": false,
       "shadow_banned": false,
       "role": "member",
@@ -244,5 +255,5 @@
       "notifications_muted": false
     }
   ],
-  "duration": "31.69ms"
+  "duration": "28.95ms"
 }

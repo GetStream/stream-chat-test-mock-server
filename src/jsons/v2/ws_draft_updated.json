@@ -1,26 +1,26 @@
 {
   "type": "draft.updated",
-  "created_at": 1790748432521738929,
+  "created_at": 1797496212924704774,
   "custom": {
   },
-  "cid": "messaging:6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
+  "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
   "draft": {
     "message": {
-      "id": "ed0cc4c9-053c-4b9c-9d95-5556a41c480b",
+      "id": "7ce836ca-abe7-4fb3-87b6-293f7cfde0a5",
       "text": "Test",
       "show_in_channel": false,
       "custom": {
       },
       "silent": false
     },
-    "channel_cid": "messaging:6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
+    "channel_cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
     "channel": {
-      "id": "6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
+      "id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
       "type": "messaging",
-      "cid": "messaging:6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
-      "last_message_at": 1790748431134277000,
-      "created_at": 1790748425634716000,
-      "updated_at": 1790748425634716000,
+      "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+      "last_message_at": 1797496211431895000,
+      "created_at": 1797496206031976000,
+      "updated_at": 1797496206031976000,
       "created_by": {
         "id": "luke_skywalker",
         "name": "Luke Skywalker",
@@ -34,10 +34,10 @@
 
         ],
         "created_at": 1643903230148169000,
-        "updated_at": 1785935604369473000,
+        "updated_at": 1796629547900288000,
         "banned": false,
         "online": true,
-        "last_active": 1790748415218891771,
+        "last_active": 1797496205698946794,
         "blocked_user_ids": [
 
         ]
@@ -47,7 +47,7 @@
       "member_count": 4,
       "config": {
         "created_at": 1649840197837805000,
-        "updated_at": 1781718049619769000,
+        "updated_at": 1796856244893062000,
         "name": "messaging",
         "typing_events": true,
         "read_events": true,
@@ -68,6 +68,9 @@
         "user_message_reminders": false,
         "shared_locations": false,
         "count_messages": false,
+        "mark_types": [
+          "played"
+        ],
         "message_retention": "infinite",
         "max_message_length": 5000,
         "automod": "AI",
@@ -77,8 +80,8 @@
         },
         "skip_last_msg_update_for_system_msgs": true,
         "voice_transcription": false,
-        "message_delete_window": 0,
         "message_edit_window": 0,
+        "message_delete_window": 0,
         "commands": [
           {
             "name": "giphy",
@@ -98,7 +101,11 @@
             "args": "[@username]",
             "set": "moderation_set"
           }
-        ]
+        ],
+        "scheduled_messages_max_per_channel": 10,
+        "scheduled_messages_max_lead_time_seconds": 10368000,
+        "scheduled_messages_min_lead_time_seconds": 60,
+        "scheduled_messages_max_per_user": 100
       },
       "custom": {
         "name": "Sync Mock Server"
@@ -106,6 +113,6 @@
     },
     "parent_message": null,
     "quoted_message": null,
-    "created_at": 1790748432514790219
+    "created_at": 1797496212918940704
   }
 }

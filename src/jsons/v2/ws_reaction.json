@@ -1,6 +1,6 @@
 {
   "reaction": {
-    "message_id": "3f687e1f-69a9-4fa9-9f4c-9c56f7e99ac9",
+    "message_id": "2ba68cc3-e356-403d-a13a-710fbc099bc0",
     "user_id": "luke_skywalker",
     "user": {
       "id": "luke_skywalker",
@@ -15,24 +15,24 @@
 
       ],
       "created_at": 1643903230148169000,
-      "updated_at": 1785935604369473000,
+      "updated_at": 1796629547900288000,
       "banned": false,
       "online": true,
-      "last_active": 1790748415218891771,
+      "last_active": 1797496205698946794,
       "blocked_user_ids": [
 
       ]
     },
     "type": "like",
     "score": 1,
-    "created_at": 1790748426759144000,
-    "updated_at": 1790748426759144000,
+    "created_at": 1797496207146528000,
+    "updated_at": 1797496207146528000,
     "custom": {
     }
   },
-  "message_id": "3f687e1f-69a9-4fa9-9f4c-9c56f7e99ac9",
+  "message_id": "2ba68cc3-e356-403d-a13a-710fbc099bc0",
   "message": {
-    "id": "3f687e1f-69a9-4fa9-9f4c-9c56f7e99ac9",
+    "id": "2ba68cc3-e356-403d-a13a-710fbc099bc0",
     "text": "Test",
     "html": "<p>Test</p>\n",
     "type": "regular",
@@ -49,10 +49,10 @@
 
       ],
       "created_at": 1643903230148169000,
-      "updated_at": 1785935604369473000,
+      "updated_at": 1796629547900288000,
       "banned": false,
       "online": true,
-      "last_active": 1790748415218891771,
+      "last_active": 1797496205698946794,
       "blocked_user_ids": [
 
       ]
@@ -66,7 +66,7 @@
     ],
     "latest_reactions": [
       {
-        "message_id": "3f687e1f-69a9-4fa9-9f4c-9c56f7e99ac9",
+        "message_id": "2ba68cc3-e356-403d-a13a-710fbc099bc0",
         "user_id": "luke_skywalker",
         "user": {
           "id": "luke_skywalker",
@@ -81,18 +81,18 @@
 
           ],
           "created_at": 1643903230148169000,
-          "updated_at": 1785935604369473000,
+          "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1790748415218891771,
+          "last_active": 1797496205698946794,
           "blocked_user_ids": [
 
           ]
         },
         "type": "like",
         "score": 1,
-        "created_at": 1790748426759144000,
-        "updated_at": 1790748426759144000,
+        "created_at": 1797496207146528000,
+        "updated_at": 1797496207146528000,
         "custom": {
         }
       }
@@ -110,8 +110,8 @@
       "like": {
         "count": 1,
         "sum_scores": 1,
-        "first_reaction_at": 1790748426759144000,
-        "last_reaction_at": 1790748426759144000,
+        "first_reaction_at": 1797496207146528000,
+        "last_reaction_at": 1797496207146528000,
         "latest_reactions_by": [
 
         ]
@@ -119,9 +119,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
-    "created_at": 1790748426434097000,
-    "updated_at": 1790748426763150000,
+    "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+    "created_at": 1797496206879156000,
+    "updated_at": 1797496207151741000,
     "custom": {
     },
     "shadowed": false,
@@ -152,29 +152,29 @@
 
     ],
     "created_at": 1643903230148169000,
-    "updated_at": 1785935604369473000,
+    "updated_at": 1796629547900288000,
     "banned": false,
     "online": true,
-    "last_active": 1790748415218891771,
+    "last_active": 1797496205698946794,
     "blocked_user_ids": [
 
     ]
   },
   "type": "reaction.new",
-  "created_at": 1790748426770053302,
+  "created_at": 1797496207159925046,
   "custom": {
   },
-  "cid": "messaging:6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
+  "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
   "channel_member_count": 3,
   "channel_type": "messaging",
-  "channel_id": "6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
+  "channel_id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
   "channel": {
-    "id": "6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
+    "id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
     "type": "messaging",
-    "cid": "messaging:6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
-    "last_message_at": 1790748426434097000,
-    "created_at": 1790748425634716000,
-    "updated_at": 1790748425634716000,
+    "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+    "last_message_at": 1797496206879156000,
+    "created_at": 1797496206031976000,
+    "updated_at": 1797496206031976000,
     "created_by": {
       "id": "luke_skywalker",
       "name": "Luke Skywalker",
@@ -188,10 +188,10 @@
 
       ],
       "created_at": 1643903230148169000,
-      "updated_at": 1785935604369473000,
+      "updated_at": 1796629547900288000,
       "banned": false,
       "online": true,
-      "last_active": 1790748415218891771,
+      "last_active": 1797496205698946794,
       "blocked_user_ids": [
 
       ]
@@ -201,7 +201,7 @@
     "member_count": 3,
     "config": {
       "created_at": 1649840197837805000,
-      "updated_at": 1781718049619769000,
+      "updated_at": 1796856244893062000,
       "name": "messaging",
       "typing_events": true,
       "read_events": true,
@@ -222,6 +222,9 @@
       "user_message_reminders": false,
       "shared_locations": false,
       "count_messages": false,
+      "mark_types": [
+        "played"
+      ],
       "message_retention": "infinite",
       "max_message_length": 5000,
       "automod": "AI",
@@ -231,8 +234,8 @@
       },
       "skip_last_msg_update_for_system_msgs": true,
       "voice_transcription": false,
-      "message_delete_window": 0,
       "message_edit_window": 0,
+      "message_delete_window": 0,
       "commands": [
         {
           "name": "giphy",
@@ -252,7 +255,11 @@
           "args": "[@username]",
           "set": "moderation_set"
         }
-      ]
+      ],
+      "scheduled_messages_max_per_channel": 10,
+      "scheduled_messages_max_lead_time_seconds": 10368000,
+      "scheduled_messages_min_lead_time_seconds": 60,
+      "scheduled_messages_max_per_user": 100
     },
     "custom": {
       "name": "Sync Mock Server"

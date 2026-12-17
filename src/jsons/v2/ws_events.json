@@ -1,7 +1,7 @@
 {
   "type": "typing.start",
-  "cid": "messaging:6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
-  "channel_id": "6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
+  "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+  "channel_id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
   "channel_type": "messaging",
   "user": {
     "id": "luke_skywalker",
@@ -16,15 +16,15 @@
 
     ],
     "created_at": 1643903230148169000,
-    "updated_at": 1785935604369473000,
+    "updated_at": 1796629547900288000,
     "banned": false,
     "online": true,
-    "last_active": 1790748415218891771,
+    "last_active": 1797496205698946794,
     "blocked_user_ids": [
 
     ]
   },
   "custom": {
   },
-  "created_at": 1790748426189354446
+  "created_at": 1797496206641813131
 }
