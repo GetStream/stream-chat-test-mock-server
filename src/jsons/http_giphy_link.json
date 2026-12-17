@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "07d29299-8b8b-44f4-b63b-390c0e53ea45",
+    "id": "da0bf030-ab1f-4c4a-9a32-c8ad38887641",
     "text": "https://giphy.com/gifs/test-gw3IWyGkC0rsazTi",
     "html": "<p><a href=\"https://giphy.com/gifs/test-gw3IWyGkC0rsazTi\" rel=\"nofollow\">https://giphy.com/gifs/test-gw3IWyGkC0rsazTi</a></p>\n",
     "type": "regular",
@@ -14,10 +14,10 @@
 
       ],
       "created_at": "2022-02-03T15:47:10.148169Z",
-      "updated_at": "2026-08-05T13:13:24.369473Z",
+      "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-09-30T06:06:55.218891771Z",
+      "last_active": "2026-12-17T08:29:56.267287496Z",
       "blocked_user_ids": [
 
       ],
@@ -33,9 +33,9 @@
         "title": "Test Computer GIF - Find & Share on GIPHY",
         "title_link": "https://giphy.com/gifs/test-gw3IWyGkC0rsazTi",
         "text": "Discover & share this Test Computer GIF with everyone you know. GIPHY is how you search, share, discover, and create GIFs.",
-        "image_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnc2ZWJneXN0NGlucW9wZXgyanJhZ3FzeDJrd20ybjc4MzBsMmZ5YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.webp",
-        "thumb_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnc2ZWJneXN0NGlucW9wZXgyanJhZ3FzeDJrd20ybjc4MzBsMmZ5YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.webp",
-        "asset_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnc2ZWJneXN0NGlucW9wZXgyanJhZ3FzeDJrd20ybjc4MzBsMmZ5YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.mp4",
+        "image_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWVmaGYzYWZiZ3J2c3QzeGVvZ2Fxd2hkcWNqZnp4Nzl4ZWhtNnI1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.webp",
+        "thumb_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWVmaGYzYWZiZ3J2c3QzeGVvZ2Fxd2hkcWNqZnp4Nzl4ZWhtNnI1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.webp",
+        "asset_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWVmaGYzYWZiZ3J2c3QzeGVvZ2Fxd2hkcWNqZnp4Nzl4ZWhtNnI1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.mp4",
         "og_scrape_url": "https://giphy.com/gifs/test-gw3IWyGkC0rsazTi"
       }
     ],
@@ -51,9 +51,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:f1cb3448-9597-4860-a530-447f2c6c9916",
-    "created_at": "2026-09-30T06:07:02.314441Z",
-    "updated_at": "2026-09-30T06:07:02.516998Z",
+    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+    "created_at": "2026-12-17T08:30:02.536306Z",
+    "updated_at": "2026-12-17T08:30:02.813371Z",
     "shadowed": false,
     "mentioned_users": [
 
@@ -69,12 +69,12 @@
 
     ],
     "channel": {
-      "id": "f1cb3448-9597-4860-a530-447f2c6c9916",
+      "id": "7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
       "type": "messaging",
-      "cid": "messaging:f1cb3448-9597-4860-a530-447f2c6c9916",
-      "last_message_at": "2026-09-30T06:07:02.314441Z",
-      "created_at": "2026-09-30T06:06:55.565838Z",
-      "updated_at": "2026-09-30T06:06:55.565838Z",
+      "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+      "last_message_at": "2026-12-17T08:30:02.536306Z",
+      "created_at": "2026-12-17T08:29:56.682086Z",
+      "updated_at": "2026-12-17T08:29:56.682087Z",
       "created_by": {
         "id": "luke_skywalker",
         "name": "Luke Skywalker",
@@ -85,10 +85,10 @@
 
         ],
         "created_at": "2022-02-03T15:47:10.148169Z",
-        "updated_at": "2026-08-05T13:13:24.369473Z",
+        "updated_at": "2026-12-07T07:45:47.900288Z",
         "banned": false,
         "online": true,
-        "last_active": "2026-09-30T06:06:55.218891771Z",
+        "last_active": "2026-12-17T08:29:56.267287496Z",
         "blocked_user_ids": [
 
         ],
@@ -99,7 +99,7 @@
       "member_count": 4,
       "config": {
         "created_at": "2022-04-13T08:56:37.837805Z",
-        "updated_at": "2026-06-17T17:40:49.619769Z",
+        "updated_at": "2026-12-09T22:44:04.893062Z",
         "name": "messaging",
         "typing_events": true,
         "read_events": true,
@@ -120,6 +120,9 @@
         "user_message_reminders": false,
         "shared_locations": false,
         "count_messages": false,
+        "mark_types": [
+          "played"
+        ],
         "message_retention": "infinite",
         "max_message_length": 5000,
         "automod": "AI",
@@ -129,8 +132,8 @@
         },
         "skip_last_msg_update_for_system_msgs": true,
         "voice_transcription": false,
-        "message_delete_window": 0,
         "message_edit_window": 0,
+        "message_delete_window": 0,
         "commands": [
           {
             "name": "giphy",
@@ -150,10 +153,14 @@
             "args": "[@username]",
             "set": "moderation_set"
           }
-        ]
+        ],
+        "scheduled_messages_max_per_channel": 10,
+        "scheduled_messages_max_lead_time_seconds": 10368000,
+        "scheduled_messages_min_lead_time_seconds": 60,
+        "scheduled_messages_max_per_user": 100
       },
       "name": "Sync Mock Server"
     }
   },
-  "duration": "130.95ms"
+  "duration": "23.69ms"
 }

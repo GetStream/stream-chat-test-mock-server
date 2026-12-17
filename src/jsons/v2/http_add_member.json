@@ -1,11 +1,11 @@
 {
   "channel": {
-    "id": "6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
+    "id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
     "type": "messaging",
-    "cid": "messaging:6bd7e72d-fdfd-49b4-913c-bbe9f777df91",
-    "last_message_at": 1790748426434097000,
-    "created_at": 1790748425634716000,
-    "updated_at": 1790748425634716000,
+    "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+    "last_message_at": 1797496206879156000,
+    "created_at": 1797496206031976000,
+    "updated_at": 1797496206031976000,
     "created_by": {
       "id": "luke_skywalker",
       "name": "Luke Skywalker",
@@ -19,10 +19,10 @@
 
       ],
       "created_at": 1643903230148169000,
-      "updated_at": 1785935604369473000,
+      "updated_at": 1796629547900288000,
       "banned": false,
       "online": true,
-      "last_active": 1790748415218891771,
+      "last_active": 1797496205698946794,
       "blocked_user_ids": [
 
       ]
@@ -32,7 +32,7 @@
     "member_count": 4,
     "config": {
       "created_at": 1649840197837805000,
-      "updated_at": 1781718049619769000,
+      "updated_at": 1796856244893062000,
       "name": "messaging",
       "typing_events": true,
       "read_events": true,
@@ -53,6 +53,9 @@
       "user_message_reminders": false,
       "shared_locations": false,
       "count_messages": false,
+      "mark_types": [
+        "played"
+      ],
       "message_retention": "infinite",
       "max_message_length": 5000,
       "automod": "AI",
@@ -62,8 +65,8 @@
       },
       "skip_last_msg_update_for_system_msgs": true,
       "voice_transcription": false,
-      "message_delete_window": 0,
       "message_edit_window": 0,
+      "message_delete_window": 0,
       "commands": [
         {
           "name": "giphy",
@@ -83,7 +86,11 @@
           "args": "[@username]",
           "set": "moderation_set"
         }
-      ]
+      ],
+      "scheduled_messages_max_per_channel": 10,
+      "scheduled_messages_max_lead_time_seconds": 10368000,
+      "scheduled_messages_min_lead_time_seconds": 60,
+      "scheduled_messages_max_per_user": 100
     },
     "own_capabilities": [
       "cast-poll-vote",
@@ -96,6 +103,7 @@
       "flag-message",
       "join-channel",
       "leave-channel",
+      "mark-read",
       "mute-channel",
       "notify-channel",
       "notify-group",
@@ -105,15 +113,18 @@
       "query-poll-votes",
       "quote-message",
       "read-events",
+      "schedule-message",
       "search-messages",
       "send-custom-events",
       "send-links",
       "send-message",
+      "send-message-mark",
       "send-poll",
       "send-reaction",
       "send-reply",
       "send-typing-events",
       "share-location",
+      "transcribe-voice-message",
       "typing-events",
       "update-channel",
       "update-channel-members",
@@ -121,6 +132,7 @@
       "upload-file"
     ],
     "hidden": false,
+    "blocked": false,
     "custom": {
       "name": "Sync Mock Server"
     }
@@ -144,7 +156,7 @@
         "updated_at": 1785203655269523000,
         "banned": false,
         "online": false,
-        "last_active": 1790673958077680000,
+        "last_active": 1797346153797448000,
         "blocked_user_ids": [
 
         ]
@@ -152,8 +164,8 @@
       "custom": {
       },
       "status": "member",
-      "created_at": 1790748425636910000,
-      "updated_at": 1790748425636910000,
+      "created_at": 1797496206035976000,
+      "updated_at": 1797496206035976000,
       "banned": false,
       "shadow_banned": false,
       "role": "member",
@@ -169,16 +181,16 @@
         "custom": {
           "birthland": "Socorro"
         },
-        "language": "en",
+        "language": "es",
         "role": "user",
         "teams": [
 
         ],
         "created_at": 1643904702156199000,
-        "updated_at": 1766071050150540000,
+        "updated_at": 1793973130111290000,
         "banned": false,
         "online": false,
-        "last_active": 1790596271928904000,
+        "last_active": 1797339761182656000,
         "blocked_user_ids": [
 
         ]
@@ -186,8 +198,8 @@
       "custom": {
       },
       "status": "member",
-      "created_at": 1790748425636910000,
-      "updated_at": 1790748425636910000,
+      "created_at": 1797496206035976000,
+      "updated_at": 1797496206035976000,
       "banned": false,
       "shadow_banned": false,
       "role": "member",
@@ -209,10 +221,10 @@
 
         ],
         "created_at": 1643903230148169000,
-        "updated_at": 1785935604369473000,
+        "updated_at": 1796629547900288000,
         "banned": false,
         "online": true,
-        "last_active": 1790748415218891771,
+        "last_active": 1797496205698946794,
         "blocked_user_ids": [
 
         ]
@@ -220,8 +232,8 @@
       "custom": {
       },
       "status": "member",
-      "created_at": 1790748425636910000,
-      "updated_at": 1790748425636910000,
+      "created_at": 1797496206035976000,
+      "updated_at": 1797496206035976000,
       "banned": false,
       "shadow_banned": false,
       "role": "owner",
@@ -237,16 +249,16 @@
         "custom": {
           "birthland": "Polis Massa"
         },
-        "language": "de",
+        "language": "en",
         "role": "user",
         "teams": [
 
         ],
         "created_at": 1643903252254140000,
-        "updated_at": 1776152257976935000,
+        "updated_at": 1796629758094845000,
         "banned": false,
         "online": false,
-        "last_active": 1790712422080155000,
+        "last_active": 1797496115251407632,
         "blocked_user_ids": [
 
         ]
@@ -254,8 +266,8 @@
       "custom": {
       },
       "status": "member",
-      "created_at": 1790748427044645000,
-      "updated_at": 1790748427044645000,
+      "created_at": 1797496207409013000,
+      "updated_at": 1797496207409013000,
       "banned": false,
       "shadow_banned": false,
       "role": "member",
@@ -263,5 +275,5 @@
       "notifications_muted": false
     }
   ],
-  "duration": "31.29ms"
+  "duration": "30.48ms"
 }
