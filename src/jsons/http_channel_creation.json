@@ -93,6 +93,7 @@
       "flag-message",
       "join-channel",
       "leave-channel",
+      "mark-read",
       "mute-channel",
       "notify-channel",
       "notify-group",

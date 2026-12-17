@@ -2,9 +2,10 @@ post '/config/read_events' do
   $channel_list['channels'].each do |channel|
     enabled = params[:value].to_s.casecmp('true').zero?
     channel['channel']['config']['read_events'] = enabled
-    # The backend derives the `read-events` capability from the config.
+    # The backend derives the `read-events` and `mark-read` capabilities from the config.
     capabilities = channel['channel']['own_capabilities']
-    enabled ? capabilities |= ['read-events'] : capabilities.delete('read-events')
+    read_capabilities = %w[read-events mark-read]
+    enabled ? capabilities |= read_capabilities : capabilities -= read_capabilities
     channel['channel']['own_capabilities'] = capabilities
   end
   halt(200)
