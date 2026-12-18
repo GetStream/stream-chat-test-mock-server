@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "28b5fbec-2553-4810-acbb-a1d28bd71917",
+    "id": "8bc30537-9f00-41e1-9667-de8e592a1a0d",
     "text": "https://images.unsplash.com/photo-1568574728383-06fca083883d",
     "html": "<p><a href=\"https://images.unsplash.com/photo-1568574728383-06fca083883d\" rel=\"nofollow\">https://images.unsplash.com/photo-1568574728383-06fca083883d</a></p>\n",
     "type": "regular",
@@ -17,7 +17,7 @@
       "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-12-17T08:29:56.267287496Z",
+      "last_active": "2026-12-18T15:16:07.564182602Z",
       "blocked_user_ids": [
 
       ],
@@ -49,9 +49,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-    "created_at": "2026-12-17T08:30:01.023559Z",
-    "updated_at": "2026-12-17T08:30:01.120359Z",
+    "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+    "created_at": "2026-12-18T15:16:12.558804Z",
+    "updated_at": "2026-12-18T15:16:12.720754Z",
     "shadowed": false,
     "mentioned_users": [
 
@@ -67,12 +67,12 @@
 
     ],
     "channel": {
-      "id": "7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+      "id": "ab3fddac-f765-4533-a6a6-18da670a6f51",
       "type": "messaging",
-      "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-      "last_message_at": "2026-12-17T08:30:01.023559Z",
-      "created_at": "2026-12-17T08:29:56.682086Z",
-      "updated_at": "2026-12-17T08:29:56.682087Z",
+      "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+      "last_message_at": "2026-12-18T15:16:12.558804Z",
+      "created_at": "2026-12-18T15:16:07.914739Z",
+      "updated_at": "2026-12-18T15:16:07.914739Z",
       "created_by": {
         "id": "luke_skywalker",
         "name": "Luke Skywalker",
@@ -86,7 +86,7 @@
         "updated_at": "2026-12-07T07:45:47.900288Z",
         "banned": false,
         "online": true,
-        "last_active": "2026-12-17T08:29:56.267287496Z",
+        "last_active": "2026-12-18T15:16:07.564182602Z",
         "blocked_user_ids": [
 
         ],
@@ -160,5 +160,5 @@
       "name": "Sync Mock Server"
     }
   },
-  "duration": "22.61ms"
+  "duration": "29.51ms"
 }

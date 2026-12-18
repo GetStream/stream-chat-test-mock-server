@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "809b7fb1-85ae-421f-878c-0146a9328f34",
+    "id": "6ea8fd71-cbd9-402a-b2e9-e4672695b92a",
     "text": "https://www.youtube.com/watch?v=xOX7MsrbaPY",
     "html": "<p><a href=\"https://www.youtube.com/watch?v=xOX7MsrbaPY\" rel=\"nofollow\">https://www.youtube.com/watch?v=xOX7MsrbaPY</a></p>\n",
     "type": "regular",
@@ -20,7 +20,7 @@
       "updated_at": 1796629547900288000,
       "banned": false,
       "online": true,
-      "last_active": 1797496205698946794,
+      "last_active": 1797606967564182602,
       "blocked_user_ids": [
 
       ]
@@ -56,9 +56,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
-    "created_at": 1797496208460157000,
-    "updated_at": 1797496208476597000,
+    "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
+    "created_at": 1797606979809807000,
+    "updated_at": 1797606979958848000,
     "custom": {
     },
     "shadowed": false,
@@ -76,12 +76,12 @@
 
     ],
     "channel": {
-      "id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+      "id": "a4b991d2-186a-47f2-a812-4692fc3f040e",
       "type": "messaging",
-      "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
-      "last_message_at": 1797496208460157000,
-      "created_at": 1797496206031976000,
-      "updated_at": 1797496206031976000,
+      "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
+      "last_message_at": 1797606979809807000,
+      "created_at": 1797606977338312000,
+      "updated_at": 1797606977338312000,
       "created_by": {
         "id": "luke_skywalker",
         "name": "Luke Skywalker",
@@ -98,7 +98,7 @@
         "updated_at": 1796629547900288000,
         "banned": false,
         "online": true,
-        "last_active": 1797496205698946794,
+        "last_active": 1797606967564182602,
         "blocked_user_ids": [
 
         ]
@@ -173,5 +173,5 @@
       }
     }
   },
-  "duration": "25.43ms"
+  "duration": "24.98ms"
 }

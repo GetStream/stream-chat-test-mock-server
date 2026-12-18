@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "a82f8fbf-17d8-43b4-a3ed-5da4e02932f7",
+    "id": "66a96c3f-f32f-459c-b27b-98efaaf7ec0f",
     "text": "/giphy Test",
     "command": "giphy",
     "html": "<p>/giphy Test</p>\n",
@@ -18,7 +18,7 @@
       "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-12-17T08:29:56.267287496Z",
+      "last_active": "2026-12-18T15:16:07.564182602Z",
       "blocked_user_ids": [
 
       ],
@@ -32,8 +32,8 @@
       {
         "type": "giphy",
         "title": "Test",
-        "title_link": "https://giphy.com/gifs/ASUofficial-finals-exam-exams-lChoLVeVhUDYYSOECk",
-        "thumb_url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/giphy.gif",
+        "title_link": "https://giphy.com/gifs/60secdocs-kAbUDLKucvb3P2JSmE",
+        "thumb_url": "https://media3.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/giphy.gif",
         "actions": [
           {
             "name": "image_action",
@@ -59,52 +59,52 @@
         ],
         "giphy": {
           "original": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/giphy.gif",
-            "width": "580",
-            "height": "1031",
-            "size": "5445771",
-            "frames": "90"
+            "url": "https://media3.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/giphy.gif",
+            "width": "480",
+            "height": "480",
+            "size": "1590539",
+            "frames": "21"
           },
           "fixed_height": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200.gif",
-            "width": "113",
+            "url": "https://media3.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/200.gif",
+            "width": "200",
             "height": "200",
-            "size": "864715",
+            "size": "301786",
             "frames": ""
           },
           "fixed_height_still": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200_s.gif",
-            "width": "113",
+            "url": "https://media3.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/200_s.gif",
+            "width": "200",
             "height": "200",
-            "size": "8727",
+            "size": "30667",
             "frames": ""
           },
           "fixed_height_downsampled": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200_d.gif",
-            "width": "113",
+            "url": "https://media3.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/200_d.gif",
+            "width": "200",
             "height": "200",
-            "size": "38290",
+            "size": "123061",
             "frames": ""
           },
           "fixed_width": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200w.gif",
+            "url": "https://media3.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/200w.gif",
             "width": "200",
-            "height": "356",
-            "size": "1837839",
+            "height": "200",
+            "size": "307464",
             "frames": ""
           },
           "fixed_width_still": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200w_s.gif",
+            "url": "https://media3.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/200w_s.gif",
             "width": "200",
-            "height": "356",
-            "size": "15418",
+            "height": "200",
+            "size": "30667",
             "frames": ""
           },
           "fixed_width_downsampled": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lChoLVeVhUDYYSOECk/200w_d.gif",
+            "url": "https://media3.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/200w_d.gif",
             "width": "200",
-            "height": "356",
-            "size": "81773",
+            "height": "200",
+            "size": "123061",
             "frames": ""
           }
         }
@@ -122,9 +122,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-    "created_at": "2026-12-17T08:29:59.0452Z",
-    "updated_at": "2026-12-17T08:29:59.0452Z",
+    "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+    "created_at": "2026-12-18T15:16:10.504167Z",
+    "updated_at": "2026-12-18T15:16:10.504167Z",
     "shadowed": false,
     "mentioned_users": [
 
@@ -139,10 +139,10 @@
     "restricted_visibility": [
 
     ],
+    "args": "Test",
     "command_info": {
       "name": "Giphy"
-    },
-    "args": "Test"
+    }
   },
-  "duration": "134.12ms"
+  "duration": "80.42ms"
 }
