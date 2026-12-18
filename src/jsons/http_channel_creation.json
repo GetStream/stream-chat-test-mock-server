@@ -1,10 +1,10 @@
 {
   "channel": {
-    "id": "7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+    "id": "ab3fddac-f765-4533-a6a6-18da670a6f51",
     "type": "messaging",
-    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-    "created_at": "2026-12-17T08:29:56.682086Z",
-    "updated_at": "2026-12-17T08:29:56.682087Z",
+    "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+    "created_at": "2026-12-18T15:16:07.914739Z",
+    "updated_at": "2026-12-18T15:16:07.914739Z",
     "created_by": {
       "id": "luke_skywalker",
       "name": "Luke Skywalker",
@@ -18,7 +18,7 @@
       "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-12-17T08:29:56.267287496Z",
+      "last_active": "2026-12-18T15:16:07.564182602Z",
       "blocked_user_ids": [
 
       ],
@@ -100,6 +100,7 @@
       "flag-message",
       "join-channel",
       "leave-channel",
+      "mark-delivered",
       "mark-read",
       "mute-channel",
       "notify-channel",
@@ -160,7 +161,7 @@
         ],
         "birthland": "Serenno"
       },
-      "last_read": "2026-12-17T08:29:56.710038544Z",
+      "last_read": "2026-12-18T15:16:07.946105265Z",
       "unread_messages": 0
     },
     {
@@ -183,7 +184,7 @@
         ],
         "birthland": "Socorro"
       },
-      "last_read": "2026-12-17T08:29:56.710038544Z",
+      "last_read": "2026-12-18T15:16:07.946105265Z",
       "unread_messages": 0
     },
     {
@@ -200,13 +201,13 @@
         "updated_at": "2026-12-07T07:45:47.900288Z",
         "banned": false,
         "online": true,
-        "last_active": "2026-12-17T08:29:56.267287496Z",
+        "last_active": "2026-12-18T15:16:07.564182602Z",
         "blocked_user_ids": [
 
         ],
         "birthland": "Tatooine"
       },
-      "last_read": "2026-12-17T08:29:56.710038544Z",
+      "last_read": "2026-12-18T15:16:07.946105265Z",
       "unread_messages": 0
     }
   ],
@@ -233,8 +234,8 @@
         "birthland": "Serenno"
       },
       "status": "member",
-      "created_at": "2026-12-17T08:29:56.688035Z",
-      "updated_at": "2026-12-17T08:29:56.688035Z",
+      "created_at": "2026-12-18T15:16:07.924145Z",
+      "updated_at": "2026-12-18T15:16:07.924145Z",
       "banned": false,
       "shadow_banned": false,
       "role": "member",
@@ -263,8 +264,8 @@
         "birthland": "Socorro"
       },
       "status": "member",
-      "created_at": "2026-12-17T08:29:56.688035Z",
-      "updated_at": "2026-12-17T08:29:56.688035Z",
+      "created_at": "2026-12-18T15:16:07.924145Z",
+      "updated_at": "2026-12-18T15:16:07.924145Z",
       "banned": false,
       "shadow_banned": false,
       "role": "member",
@@ -286,15 +287,15 @@
         "updated_at": "2026-12-07T07:45:47.900288Z",
         "banned": false,
         "online": true,
-        "last_active": "2026-12-17T08:29:56.267287496Z",
+        "last_active": "2026-12-18T15:16:07.564182602Z",
         "blocked_user_ids": [
 
         ],
         "birthland": "Tatooine"
       },
       "status": "member",
-      "created_at": "2026-12-17T08:29:56.688035Z",
-      "updated_at": "2026-12-17T08:29:56.688035Z",
+      "created_at": "2026-12-18T15:16:07.924145Z",
+      "updated_at": "2026-12-18T15:16:07.924145Z",
       "banned": false,
       "shadow_banned": false,
       "role": "owner",
@@ -317,15 +318,15 @@
       "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-12-17T08:29:56.267287496Z",
+      "last_active": "2026-12-18T15:16:07.564182602Z",
       "blocked_user_ids": [
 
       ],
       "birthland": "Tatooine"
     },
     "status": "member",
-    "created_at": "2026-12-17T08:29:56.688035Z",
-    "updated_at": "2026-12-17T08:29:56.688035Z",
+    "created_at": "2026-12-18T15:16:07.924145Z",
+    "updated_at": "2026-12-18T15:16:07.924145Z",
     "banned": false,
     "shadow_banned": false,
     "role": "owner",
@@ -335,5 +336,5 @@
   "threads": [
 
   ],
-  "duration": "68.76ms"
+  "duration": "70.91ms"
 }

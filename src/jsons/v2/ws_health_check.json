@@ -1,7 +1,7 @@
 {
   "type": "connection.ok",
-  "created_at": 1797496205718319943,
-  "connection_id": "6b0d8324-0a82-3d40-0300-000001ce41eb",
+  "created_at": 1797606977009866044,
+  "connection_id": "6b2426bc-0a82-72e9-0300-00000017f867",
   "me": {
     "id": "luke_skywalker",
     "name": "Luke Skywalker",
@@ -18,7 +18,7 @@
     "updated_at": 1796629547900288000,
     "banned": false,
     "online": true,
-    "last_active": 1797496205698946794,
+    "last_active": 1797606976991621174,
     "privacy_settings": {
       "typing_indicators": {
         "enabled": true
@@ -67,7 +67,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -110,7 +110,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -156,7 +156,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -201,7 +201,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -245,7 +245,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -288,7 +288,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -334,7 +334,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -355,7 +355,7 @@
           "updated_at": 1794483238205604000,
           "banned": false,
           "online": false,
-          "last_active": 1797495220018299224,
+          "last_active": 1797583653857953000,
           "blocked_user_ids": [
 
           ]
@@ -380,7 +380,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -428,7 +428,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -456,7 +456,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -550,7 +550,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -578,7 +578,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -672,7 +672,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -700,7 +700,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -794,7 +794,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -822,7 +822,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -915,7 +915,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -943,7 +943,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -1036,7 +1036,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -1064,7 +1064,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -1157,7 +1157,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -1185,7 +1185,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -1277,7 +1277,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -1304,8 +1304,8 @@
             "created_at": 1643903252254140000,
             "updated_at": 1796629758094845000,
             "banned": false,
-            "online": false,
-            "last_active": 1797496115251407632,
+            "online": true,
+            "last_active": 1797606959255711548,
             "blocked_user_ids": [
 
             ]
@@ -1398,7 +1398,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -1426,7 +1426,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -1518,7 +1518,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -1546,7 +1546,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -1639,7 +1639,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -1667,7 +1667,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -1759,7 +1759,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -1787,7 +1787,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -1879,7 +1879,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -1907,7 +1907,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -1999,7 +1999,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -2027,7 +2027,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -2120,7 +2120,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -2148,7 +2148,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -2241,7 +2241,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -2269,7 +2269,7 @@
             "updated_at": 1794483238205604000,
             "banned": false,
             "online": false,
-            "last_active": 1797495220018299224,
+            "last_active": 1797583653857953000,
             "blocked_user_ids": [
 
             ]
@@ -2338,7 +2338,7 @@
             "scheduled_messages_max_per_user": 100
           },
           "custom": {
-            "image": "https://us-east4.gcp.stream-io-cdn.com/1166220/images/b214aa1b-230b-42ec-bfef-a1bea9bfc91e.9C81A5EF-7F1C-4358-BC38-435815C3FBD2.jpg?oh=2848&ow=4288&URLPrefix=aHR0cHM6Ly91cy1lYXN0NC5nY3Auc3RyZWFtLWlvLWNkbi5jb20vMTE2NjIyMC9pbWFnZXMvYjIxNGFhMWItMjMwYi00MmVjLWJmZWYtYTFiZWE5YmZjOTFlLjlDODFBNUVGLTdGMUMtNDM1OC1CQzM4LTQzNTgxNUMzRkJEMi5qcGc&Expires=1798628961&KeyName=chat-us-east4-cdn-key&Signature=g8AUQ4UZwCEPBD2S18h2IvzUyvw",
+            "image": "https://us-east4.gcp.stream-io-cdn.com/1166220/images/b214aa1b-230b-42ec-bfef-a1bea9bfc91e.9C81A5EF-7F1C-4358-BC38-435815C3FBD2.jpg?oh=2848&ow=4288&URLPrefix=aHR0cHM6Ly91cy1lYXN0NC5nY3Auc3RyZWFtLWlvLWNkbi5jb20vMTE2NjIyMC9pbWFnZXMvYjIxNGFhMWItMjMwYi00MmVjLWJmZWYtYTFiZWE5YmZjOTFlLjlDODFBNUVGLTdGMUMtNDM1OC1CQzM4LTQzNTgxNUMzRkJEMi5qcGc&Expires=1798798248&KeyName=chat-us-east4-cdn-key&Signature=TxYEL5q7x0m3Pq28dbOj7e1vAiY",
             "is_pinned_by_chewbacca": true,
             "name": "Unread testing"
           },
@@ -2364,7 +2364,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -2392,7 +2392,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -2485,7 +2485,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -2513,7 +2513,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -2605,7 +2605,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -2633,7 +2633,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -2735,7 +2735,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -2763,7 +2763,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -2855,7 +2855,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -2976,7 +2976,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3004,7 +3004,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -3096,7 +3096,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3124,7 +3124,7 @@
             "updated_at": 1794483238205604000,
             "banned": false,
             "online": false,
-            "last_active": 1797495220018299224,
+            "last_active": 1797583653857953000,
             "blocked_user_ids": [
 
             ]
@@ -3217,7 +3217,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3245,7 +3245,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -3337,7 +3337,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3457,7 +3457,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3484,7 +3484,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -3576,7 +3576,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3699,7 +3699,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3727,7 +3727,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -3820,7 +3820,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3848,7 +3848,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -3940,7 +3940,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -3968,7 +3968,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -4061,7 +4061,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -4089,7 +4089,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -4182,7 +4182,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -4210,7 +4210,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -4302,7 +4302,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -4330,7 +4330,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -4422,7 +4422,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -4543,7 +4543,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -4664,7 +4664,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -4692,7 +4692,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -4784,7 +4784,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606976991621174,
           "blocked_user_ids": [
 
           ]
@@ -4812,7 +4812,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -4889,8 +4889,8 @@
         "updated_at": 1653552411600570000
       }
     ],
-    "total_unread_count": 3,
-    "unread_channels": 2,
+    "total_unread_count": 1,
+    "unread_channels": 1,
     "unread_threads": 2,
     "latest_hidden_channels": null
   }

@@ -1,12 +1,12 @@
 {
-  "duration": "16.01ms",
+  "duration": "21.43ms",
   "channel": {
-    "id": "7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+    "id": "ab3fddac-f765-4533-a6a6-18da670a6f51",
     "type": "messaging",
-    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-    "created_at": "2026-12-17T08:29:56.682086Z",
-    "updated_at": "2026-12-17T08:30:04.506539Z",
-    "deleted_at": "2026-12-17T08:30:04.775546Z",
+    "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+    "created_at": "2026-12-18T15:16:07.914739Z",
+    "updated_at": "2026-12-18T15:16:16.00213Z",
+    "deleted_at": "2026-12-18T15:16:16.253004Z",
     "created_by": null,
     "frozen": false,
     "disabled": false,
@@ -33,8 +33,8 @@
           "birthland": "Serenno"
         },
         "status": "member",
-        "created_at": "2026-12-17T08:29:56.688035Z",
-        "updated_at": "2026-12-17T08:29:56.688035Z",
+        "created_at": "2026-12-18T15:16:07.924145Z",
+        "updated_at": "2026-12-18T15:16:07.924145Z",
         "banned": false,
         "shadow_banned": false,
         "role": "member",
@@ -63,8 +63,8 @@
           "birthland": "Socorro"
         },
         "status": "member",
-        "created_at": "2026-12-17T08:29:56.688035Z",
-        "updated_at": "2026-12-17T08:29:56.688035Z",
+        "created_at": "2026-12-18T15:16:07.924145Z",
+        "updated_at": "2026-12-18T15:16:07.924145Z",
         "banned": false,
         "shadow_banned": false,
         "role": "member",
@@ -86,15 +86,15 @@
           "updated_at": "2026-12-07T07:45:47.900288Z",
           "banned": false,
           "online": true,
-          "last_active": "2026-12-17T08:29:56.267287496Z",
+          "last_active": "2026-12-18T15:16:07.564182602Z",
           "blocked_user_ids": [
 
           ],
           "birthland": "Tatooine"
         },
         "status": "member",
-        "created_at": "2026-12-17T08:29:56.688035Z",
-        "updated_at": "2026-12-17T08:29:56.688035Z",
+        "created_at": "2026-12-18T15:16:07.924145Z",
+        "updated_at": "2026-12-18T15:16:07.924145Z",
         "banned": false,
         "shadow_banned": false,
         "role": "owner",
@@ -115,16 +115,16 @@
           "created_at": "2022-02-03T15:47:32.25414Z",
           "updated_at": "2026-12-07T07:49:18.094845Z",
           "banned": false,
-          "online": false,
-          "last_active": "2026-12-17T08:28:35.251407632Z",
+          "online": true,
+          "last_active": "2026-12-18T15:15:59.255711548Z",
           "blocked_user_ids": [
 
           ],
           "birthland": "Polis Massa"
         },
         "status": "member",
-        "created_at": "2026-12-17T08:29:58.240226Z",
-        "updated_at": "2026-12-17T08:29:58.240226Z",
+        "created_at": "2026-12-18T15:16:09.710036Z",
+        "updated_at": "2026-12-18T15:16:09.710036Z",
         "banned": false,
         "shadow_banned": false,
         "role": "member",
@@ -194,7 +194,7 @@
       "scheduled_messages_min_lead_time_seconds": 60,
       "scheduled_messages_max_per_user": 100
     },
-    "truncated_at": "2026-12-17T08:30:04.775546Z",
+    "truncated_at": "2026-12-18T15:16:16.253004Z",
     "truncated_by": {
       "id": "luke_skywalker",
       "name": "Luke Skywalker",
@@ -208,7 +208,7 @@
       "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-12-17T08:29:56.267287496Z",
+      "last_active": "2026-12-18T15:16:07.564182602Z",
       "blocked_user_ids": [
 
       ],

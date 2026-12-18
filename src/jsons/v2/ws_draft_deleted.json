@@ -1,9 +1,9 @@
 {
   "type": "draft.deleted",
-  "created_at": 1797496213158646999,
+  "created_at": 1797606984546944218,
   "custom": {
   },
-  "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+  "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
   "draft": {
     "message": {
       "id": "",
@@ -11,7 +11,7 @@
       "custom": {
       }
     },
-    "channel_cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+    "channel_cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
     "channel": null,
     "parent_message": null,
     "quoted_message": null,

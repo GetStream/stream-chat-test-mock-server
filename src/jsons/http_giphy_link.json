@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "da0bf030-ab1f-4c4a-9a32-c8ad38887641",
+    "id": "7e734d71-4213-4648-a992-916d37eeec70",
     "text": "https://giphy.com/gifs/test-gw3IWyGkC0rsazTi",
     "html": "<p><a href=\"https://giphy.com/gifs/test-gw3IWyGkC0rsazTi\" rel=\"nofollow\">https://giphy.com/gifs/test-gw3IWyGkC0rsazTi</a></p>\n",
     "type": "regular",
@@ -17,7 +17,7 @@
       "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-12-17T08:29:56.267287496Z",
+      "last_active": "2026-12-18T15:16:07.564182602Z",
       "blocked_user_ids": [
 
       ],
@@ -33,9 +33,9 @@
         "title": "Test Computer GIF - Find & Share on GIPHY",
         "title_link": "https://giphy.com/gifs/test-gw3IWyGkC0rsazTi",
         "text": "Discover & share this Test Computer GIF with everyone you know. GIPHY is how you search, share, discover, and create GIFs.",
-        "image_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWVmaGYzYWZiZ3J2c3QzeGVvZ2Fxd2hkcWNqZnp4Nzl4ZWhtNnI1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.webp",
-        "thumb_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWVmaGYzYWZiZ3J2c3QzeGVvZ2Fxd2hkcWNqZnp4Nzl4ZWhtNnI1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.webp",
-        "asset_url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWVmaGYzYWZiZ3J2c3QzeGVvZ2Fxd2hkcWNqZnp4Nzl4ZWhtNnI1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.mp4",
+        "image_url": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXE5MHo1bGJsNmFocmxzczRwdXc0dnVlemNsa2pxNnBxdzdkM3NycyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.webp",
+        "thumb_url": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXE5MHo1bGJsNmFocmxzczRwdXc0dnVlemNsa2pxNnBxdzdkM3NycyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.webp",
+        "asset_url": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXE5MHo1bGJsNmFocmxzczRwdXc0dnVlemNsa2pxNnBxdzdkM3NycyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gw3IWyGkC0rsazTi/giphy.mp4",
         "og_scrape_url": "https://giphy.com/gifs/test-gw3IWyGkC0rsazTi"
       }
     ],
@@ -51,9 +51,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-    "created_at": "2026-12-17T08:30:02.536306Z",
-    "updated_at": "2026-12-17T08:30:02.813371Z",
+    "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+    "created_at": "2026-12-18T15:16:14.073947Z",
+    "updated_at": "2026-12-18T15:16:14.352307Z",
     "shadowed": false,
     "mentioned_users": [
 
@@ -69,12 +69,12 @@
 
     ],
     "channel": {
-      "id": "7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+      "id": "ab3fddac-f765-4533-a6a6-18da670a6f51",
       "type": "messaging",
-      "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-      "last_message_at": "2026-12-17T08:30:02.536306Z",
-      "created_at": "2026-12-17T08:29:56.682086Z",
-      "updated_at": "2026-12-17T08:29:56.682087Z",
+      "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+      "last_message_at": "2026-12-18T15:16:14.073947Z",
+      "created_at": "2026-12-18T15:16:07.914739Z",
+      "updated_at": "2026-12-18T15:16:07.914739Z",
       "created_by": {
         "id": "luke_skywalker",
         "name": "Luke Skywalker",
@@ -88,7 +88,7 @@
         "updated_at": "2026-12-07T07:45:47.900288Z",
         "banned": false,
         "online": true,
-        "last_active": "2026-12-17T08:29:56.267287496Z",
+        "last_active": "2026-12-18T15:16:07.564182602Z",
         "blocked_user_ids": [
 
         ],
@@ -162,5 +162,5 @@
       "name": "Sync Mock Server"
     }
   },
-  "duration": "23.69ms"
+  "duration": "28.88ms"
 }

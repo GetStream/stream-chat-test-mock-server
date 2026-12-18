@@ -1,18 +1,18 @@
 {
   "type": "message.new",
-  "created_at": 1797496206890249778,
+  "created_at": 1797606978260001120,
   "custom": {
   },
-  "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+  "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
   "channel_member_count": 3,
   "channel_custom": {
     "name": "Sync Mock Server"
   },
   "channel_type": "messaging",
-  "channel_id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
-  "message_id": "2ba68cc3-e356-403d-a13a-710fbc099bc0",
+  "channel_id": "a4b991d2-186a-47f2-a812-4692fc3f040e",
+  "message_id": "75fb22af-f145-4e90-b9d7-fb6a6c02f26c",
   "message": {
-    "id": "2ba68cc3-e356-403d-a13a-710fbc099bc0",
+    "id": "75fb22af-f145-4e90-b9d7-fb6a6c02f26c",
     "text": "Test",
     "html": "<p>Test</p>\n",
     "type": "regular",
@@ -32,7 +32,7 @@
       "updated_at": 1796629547900288000,
       "banned": false,
       "online": true,
-      "last_active": 1797496205698946794,
+      "last_active": 1797606967564182602,
       "blocked_user_ids": [
 
       ]
@@ -56,9 +56,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
-    "created_at": 1797496206879156000,
-    "updated_at": 1797496206879156000,
+    "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
+    "created_at": 1797606978248455000,
+    "updated_at": 1797606978248455000,
     "custom": {
     },
     "shadowed": false,
@@ -92,13 +92,13 @@
     "updated_at": 1796629547900288000,
     "banned": false,
     "online": true,
-    "last_active": 1797496205698946794,
+    "last_active": 1797606967564182602,
     "blocked_user_ids": [
 
     ]
   },
   "watcher_count": 1,
-  "unread_count": 3,
-  "total_unread_count": 3,
-  "unread_channels": 2
+  "unread_count": 1,
+  "total_unread_count": 1,
+  "unread_channels": 1
 }

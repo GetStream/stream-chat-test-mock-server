@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "5bce4d11-2c8d-416b-89d2-432af29b677c",
+    "id": "b9ed18a2-83c8-43ea-bc06-a4ab2a000e4e",
     "text": "Test",
     "html": "<p>Test</p>\n",
     "type": "regular",
@@ -17,7 +17,7 @@
       "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-12-17T08:29:56.267287496Z",
+      "last_active": "2026-12-18T15:16:07.564182602Z",
       "blocked_user_ids": [
 
       ],
@@ -42,9 +42,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-    "created_at": "2026-12-17T08:29:57.747714Z",
-    "updated_at": "2026-12-17T08:29:57.747714Z",
+    "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+    "created_at": "2026-12-18T15:16:09.193598Z",
+    "updated_at": "2026-12-18T15:16:09.193598Z",
     "shadowed": false,
     "mentioned_users": [
 
@@ -60,5 +60,5 @@
 
     ]
   },
-  "duration": "131.55ms"
+  "duration": "260.80ms"
 }
