@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "941f1955-0e43-4f31-8493-69302124b559",
+    "id": "5c920276-d706-4ad3-b274-3314bc98cba5",
     "text": "/giphy Test",
     "command": "giphy",
     "html": "<p>/giphy Test</p>\n",
@@ -21,7 +21,7 @@
       "updated_at": 1796629547900288000,
       "banned": false,
       "online": true,
-      "last_active": 1797496205698946794,
+      "last_active": 1797606967564182602,
       "blocked_user_ids": [
 
       ]
@@ -34,8 +34,8 @@
       {
         "type": "giphy",
         "title": "Test",
-        "title_link": "https://giphy.com/gifs/ricerobot-rico-rice-robot-cute-8mdp2hD3u0QqN3hTP7",
-        "thumb_url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mdp2hD3u0QqN3hTP7/giphy.gif",
+        "title_link": "https://giphy.com/gifs/book-library-muffin-and-nuts-2xnO6tTIYYFE2j3IqQ",
+        "thumb_url": "https://media4.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2xnO6tTIYYFE2j3IqQ/giphy.gif",
         "actions": [
           {
             "name": "image_action",
@@ -63,52 +63,52 @@
         },
         "giphy": {
           "original": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mdp2hD3u0QqN3hTP7/giphy.gif",
+            "url": "https://media4.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2xnO6tTIYYFE2j3IqQ/giphy.gif",
             "width": "480",
             "height": "480",
-            "size": "556413",
-            "frames": "12"
+            "size": "2209304",
+            "frames": "15"
           },
           "fixed_height": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mdp2hD3u0QqN3hTP7/200.gif",
+            "url": "https://media4.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2xnO6tTIYYFE2j3IqQ/200.gif",
             "width": "200",
             "height": "200",
-            "size": "126486",
+            "size": "256596",
             "frames": ""
           },
           "fixed_height_still": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mdp2hD3u0QqN3hTP7/200_s.gif",
+            "url": "https://media4.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2xnO6tTIYYFE2j3IqQ/200_s.gif",
             "width": "200",
             "height": "200",
-            "size": "13085",
+            "size": "20140",
             "frames": ""
           },
           "fixed_height_downsampled": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mdp2hD3u0QqN3hTP7/200_d.gif",
+            "url": "https://media4.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2xnO6tTIYYFE2j3IqQ/200_d.gif",
             "width": "200",
             "height": "200",
-            "size": "68513",
+            "size": "125592",
             "frames": ""
           },
           "fixed_width": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mdp2hD3u0QqN3hTP7/200w.gif",
+            "url": "https://media4.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2xnO6tTIYYFE2j3IqQ/200w.gif",
             "width": "200",
             "height": "200",
-            "size": "126486",
+            "size": "322774",
             "frames": ""
           },
           "fixed_width_still": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mdp2hD3u0QqN3hTP7/200w_s.gif",
+            "url": "https://media4.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2xnO6tTIYYFE2j3IqQ/200w_s.gif",
             "width": "200",
             "height": "200",
-            "size": "13085",
+            "size": "20140",
             "frames": ""
           },
           "fixed_width_downsampled": {
-            "url": "https://media0.giphy.com/media/v1.Y2lkPWM0YjAzNjc1eWkwd28xdnlyNHkwa2dkdjQyaWhhY200dW1ha2oxNGc2MnM5NmFtdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mdp2hD3u0QqN3hTP7/200w_d.gif",
+            "url": "https://media4.giphy.com/media/v1.Y2lkPWM0YjAzNjc1ZDB0cWx1NWhqcmN3eWZncjRwcWt1NzlxbmxlczlzYWprM3puZW1hOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2xnO6tTIYYFE2j3IqQ/200w_d.gif",
             "width": "200",
             "height": "200",
-            "size": "68513",
+            "size": "125592",
             "frames": ""
           }
         }
@@ -126,15 +126,15 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
-    "created_at": 1797496208211772000,
-    "updated_at": 1797496208211772000,
+    "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
+    "created_at": 1797606979565497000,
+    "updated_at": 1797606979565497000,
     "custom": {
-      "args": "Test",
-      "command": "giphy",
       "command_info": {
         "name": "Giphy"
-      }
+      },
+      "args": "Test",
+      "command": "giphy"
     },
     "shadowed": false,
     "mentioned_users": [
@@ -151,5 +151,5 @@
 
     ]
   },
-  "duration": "47.59ms"
+  "duration": "47.31ms"
 }

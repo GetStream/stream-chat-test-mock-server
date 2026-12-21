@@ -1,22 +1,22 @@
 {
   "type": "draft.updated",
-  "created_at": "2026-12-17T08:30:04.029910653Z",
-  "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+  "created_at": "2026-12-18T15:16:15.5519219Z",
+  "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
   "draft": {
     "message": {
-      "id": "b6b3fc32-935c-4d7c-a85b-c4404ecf77c2",
+      "id": "0ad1554c-3441-4137-9747-2c98b45bf2ae",
       "text": "Test",
       "show_in_channel": false,
       "silent": false
     },
-    "channel_cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+    "channel_cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
     "channel": {
-      "id": "7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+      "id": "ab3fddac-f765-4533-a6a6-18da670a6f51",
       "type": "messaging",
-      "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-      "last_message_at": "2026-12-17T08:30:02.536306Z",
-      "created_at": "2026-12-17T08:29:56.682086Z",
-      "updated_at": "2026-12-17T08:29:56.682087Z",
+      "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+      "last_message_at": "2026-12-18T15:16:14.073947Z",
+      "created_at": "2026-12-18T15:16:07.914739Z",
+      "updated_at": "2026-12-18T15:16:07.914739Z",
       "created_by": {
         "id": "luke_skywalker",
         "name": "Luke Skywalker",
@@ -30,7 +30,7 @@
         "updated_at": "2026-12-07T07:45:47.900288Z",
         "banned": false,
         "online": true,
-        "last_active": "2026-12-17T08:29:56.267287496Z",
+        "last_active": "2026-12-18T15:16:07.564182602Z",
         "blocked_user_ids": [
 
         ],
@@ -105,6 +105,6 @@
     },
     "parent_message": null,
     "quoted_message": null,
-    "created_at": "2026-12-17T08:30:04.020468313Z"
+    "created_at": "2026-12-18T15:16:15.545505291Z"
   }
 }

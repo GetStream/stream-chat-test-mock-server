@@ -1,6 +1,6 @@
 {
   "message": {
-    "id": "84686e94-4e50-4dff-baee-dba8434662b7",
+    "id": "9711c44c-456e-4634-b731-2ce14dd7888b",
     "text": "https://www.youtube.com/watch?v=xOX7MsrbaPY",
     "html": "<p><a href=\"https://www.youtube.com/watch?v=xOX7MsrbaPY\" rel=\"nofollow\">https://www.youtube.com/watch?v=xOX7MsrbaPY</a></p>\n",
     "type": "regular",
@@ -17,7 +17,7 @@
       "updated_at": "2026-12-07T07:45:47.900288Z",
       "banned": false,
       "online": true,
-      "last_active": "2026-12-17T08:29:56.267287496Z",
+      "last_active": "2026-12-18T15:16:07.564182602Z",
       "blocked_user_ids": [
 
       ],
@@ -52,9 +52,9 @@
     },
     "reply_count": 0,
     "deleted_reply_count": 0,
-    "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-    "created_at": "2026-12-17T08:29:59.526078Z",
-    "updated_at": "2026-12-17T08:29:59.640395Z",
+    "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+    "created_at": "2026-12-18T15:16:11.046545Z",
+    "updated_at": "2026-12-18T15:16:11.164189Z",
     "shadowed": false,
     "mentioned_users": [
 
@@ -70,12 +70,12 @@
 
     ],
     "channel": {
-      "id": "7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
+      "id": "ab3fddac-f765-4533-a6a6-18da670a6f51",
       "type": "messaging",
-      "cid": "messaging:7d7a5953-be7b-49ad-9bde-f5ababd7f88b",
-      "last_message_at": "2026-12-17T08:29:59.526078Z",
-      "created_at": "2026-12-17T08:29:56.682086Z",
-      "updated_at": "2026-12-17T08:29:56.682087Z",
+      "cid": "messaging:ab3fddac-f765-4533-a6a6-18da670a6f51",
+      "last_message_at": "2026-12-18T15:16:11.046545Z",
+      "created_at": "2026-12-18T15:16:07.914739Z",
+      "updated_at": "2026-12-18T15:16:07.914739Z",
       "created_by": {
         "id": "luke_skywalker",
         "name": "Luke Skywalker",
@@ -89,7 +89,7 @@
         "updated_at": "2026-12-07T07:45:47.900288Z",
         "banned": false,
         "online": true,
-        "last_active": "2026-12-17T08:29:56.267287496Z",
+        "last_active": "2026-12-18T15:16:07.564182602Z",
         "blocked_user_ids": [
 
         ],
@@ -163,5 +163,5 @@
       "name": "Sync Mock Server"
     }
   },
-  "duration": "261.68ms"
+  "duration": "256.14ms"
 }

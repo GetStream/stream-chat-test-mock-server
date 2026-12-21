@@ -1,26 +1,26 @@
 {
   "type": "draft.updated",
-  "created_at": 1797496212924704774,
+  "created_at": 1797606984312208027,
   "custom": {
   },
-  "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+  "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
   "draft": {
     "message": {
-      "id": "7ce836ca-abe7-4fb3-87b6-293f7cfde0a5",
+      "id": "c72dfc87-ec1c-454e-8501-ea1125bc5ddc",
       "text": "Test",
       "show_in_channel": false,
       "custom": {
       },
       "silent": false
     },
-    "channel_cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+    "channel_cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
     "channel": {
-      "id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+      "id": "a4b991d2-186a-47f2-a812-4692fc3f040e",
       "type": "messaging",
-      "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
-      "last_message_at": 1797496211431895000,
-      "created_at": 1797496206031976000,
-      "updated_at": 1797496206031976000,
+      "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
+      "last_message_at": 1797606982834469000,
+      "created_at": 1797606977338312000,
+      "updated_at": 1797606977338312000,
       "created_by": {
         "id": "luke_skywalker",
         "name": "Luke Skywalker",
@@ -37,7 +37,7 @@
         "updated_at": 1796629547900288000,
         "banned": false,
         "online": true,
-        "last_active": 1797496205698946794,
+        "last_active": 1797606967564182602,
         "blocked_user_ids": [
 
         ]
@@ -113,6 +113,6 @@
     },
     "parent_message": null,
     "quoted_message": null,
-    "created_at": 1797496212918940704
+    "created_at": 1797606984307022067
   }
 }

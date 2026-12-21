@@ -2,11 +2,11 @@
   "channels": [
     {
       "channel": {
-        "id": "6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
+        "id": "a4b991d2-186a-47f2-a812-4692fc3f040e",
         "type": "messaging",
-        "cid": "messaging:6b307b68-abf6-4769-8ce3-3dfd6bf96d2e",
-        "created_at": 1797496206031976000,
-        "updated_at": 1797496206031976000,
+        "cid": "messaging:a4b991d2-186a-47f2-a812-4692fc3f040e",
+        "created_at": 1797606977338312000,
+        "updated_at": 1797606977338312000,
         "created_by": {
           "id": "luke_skywalker",
           "name": "Luke Skywalker",
@@ -23,7 +23,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606967564182602,
           "blocked_user_ids": [
 
           ]
@@ -104,6 +104,7 @@
           "flag-message",
           "join-channel",
           "leave-channel",
+          "mark-delivered",
           "mark-read",
           "mute-channel",
           "notify-channel",
@@ -169,7 +170,7 @@
             ]
           },
           "unread_messages": 0,
-          "last_read": "2026-12-17T08:30:06Z"
+          "last_read": "2026-12-18T15:16:17Z"
         },
         {
           "user": {
@@ -194,7 +195,7 @@
             ]
           },
           "unread_messages": 0,
-          "last_read": "2026-12-17T08:30:06Z"
+          "last_read": "2026-12-18T15:16:17Z"
         },
         {
           "user": {
@@ -213,13 +214,13 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
           },
           "unread_messages": 0,
-          "last_read": "2026-12-17T08:30:06Z"
+          "last_read": "2026-12-18T15:16:17Z"
         }
       ],
       "members": [
@@ -249,8 +250,8 @@
           "custom": {
           },
           "status": "member",
-          "created_at": 1797496206035976000,
-          "updated_at": 1797496206035976000,
+          "created_at": 1797606977343211000,
+          "updated_at": 1797606977343211000,
           "banned": false,
           "shadow_banned": false,
           "role": "member",
@@ -283,8 +284,8 @@
           "custom": {
           },
           "status": "member",
-          "created_at": 1797496206035976000,
-          "updated_at": 1797496206035976000,
+          "created_at": 1797606977343211000,
+          "updated_at": 1797606977343211000,
           "banned": false,
           "shadow_banned": false,
           "role": "member",
@@ -309,7 +310,7 @@
             "updated_at": 1796629547900288000,
             "banned": false,
             "online": true,
-            "last_active": 1797496205698946794,
+            "last_active": 1797606967564182602,
             "blocked_user_ids": [
 
             ]
@@ -317,8 +318,8 @@
           "custom": {
           },
           "status": "member",
-          "created_at": 1797496206035976000,
-          "updated_at": 1797496206035976000,
+          "created_at": 1797606977343211000,
+          "updated_at": 1797606977343211000,
           "banned": false,
           "shadow_banned": false,
           "role": "owner",
@@ -344,7 +345,7 @@
           "updated_at": 1796629547900288000,
           "banned": false,
           "online": true,
-          "last_active": 1797496205698946794,
+          "last_active": 1797606967564182602,
           "blocked_user_ids": [
 
           ]
@@ -352,8 +353,8 @@
         "custom": {
         },
         "status": "member",
-        "created_at": 1797496206035976000,
-        "updated_at": 1797496206035976000,
+        "created_at": 1797606977343211000,
+        "updated_at": 1797606977343211000,
         "banned": false,
         "shadow_banned": false,
         "channel_role": "channel_member",
@@ -364,5 +365,5 @@
       ]
     }
   ],
-  "duration": "84.90ms"
+  "duration": "100.86ms"
 }
