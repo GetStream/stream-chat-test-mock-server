@@ -326,7 +326,7 @@ def query_grouped_channels(groups:, limit:, sort: nil)
         'channels' => channels[offset, page_limit] || [],
         'next' => next_offset < channels.count ? next_offset.to_s : nil,
         'prev' => offset.positive? ? [offset - page_limit, 0].max.to_s : nil,
-        'unread_channels' => channels.count { |c| current_user_unread_messages(c) > 0 }
+        'unread_channels' => channels.count { |c| current_user_unread?(c) }
       }
     ]
   end

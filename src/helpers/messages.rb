@@ -271,11 +271,13 @@ def post_message(message:, channel_id:, skip_enrich_url: nil)
   end
 
   response['message'] = mocked_message
+  soft_unread_cleared = false
   if message_type == :regular
-    track_message_read_states(channel_id: channel_id, message: mocked_message)
+    soft_unread_cleared = track_message_read_states(channel_id: channel_id, message: mocked_message)
     update_last_message_at(channel_id: channel_id, message: mocked_message)
   end
   send_message_ws(response: response, event_type: MessageEventType.new) if broadcast_new_message?(message_type)
+  broadcast_soft_unread_cleared(channel_id) if soft_unread_cleared
   response
 end
 

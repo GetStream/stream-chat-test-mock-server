@@ -82,6 +82,14 @@ def create_reaction(type:, message_id:, user: current_user, delete: nil, delay: 
   else
     send_reaction_ws(response: response, event_type: event_type)
   end
+  clear_soft_unread_after_reaction(message) if !delete && user['id'] == current_user['id']
 
   response.to_s
+end
+
+# Like the backend, the app user's own reaction clears their soft unread mark on the channel.
+def clear_soft_unread_after_reaction(message)
+  channel_id = message['cid'].split(':').last
+  read = find_read_state(channel: find_channel_by_id(channel_id), user_id: current_user['id'])
+  broadcast_soft_unread_cleared(channel_id) if read && clear_soft_unread(read)
 end
