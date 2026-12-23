@@ -347,6 +347,11 @@ def truncate_channel(channel_id:, request_body:)
   channel['channel']['truncated_by'] = truncated_by
   channel['messages'] = []
 
+  # Truncating clears every member's soft unread mark. Clients keep theirs on `channel.truncated`
+  # and wait for the event of the clear.
+  clear_app_user_soft_unread(channel_id)
+  channel['read'].each { |read| clear_soft_unread(read) }
+
   # Prepare response
   response = Mocks.truncate
   response['channel']['id'] = channel_id

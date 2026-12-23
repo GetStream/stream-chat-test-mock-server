@@ -247,34 +247,40 @@ def requested_channel
   channel
 end
 
-# The app user's actions on another device. The app under test only receives their events.
-### Parameters
-# `channel_name`: String - Act on the channel with this name instead of the current channel
+# The `/user` endpoints are the app user's actions on another device. The app under test only
+# receives their events.
 
 # Marks the channel unread without a message (soft unread).
+### Parameters
+# `channel_name`: String - Act on the channel with this name instead of the current channel
 post '/user/soft_unread' do
   soft_unread_channel_as_app_user(requested_channel)
   ''
 end
 
 # Marks the channel read.
+### Parameters
+# `channel_name`: String - Act on the channel with this name instead of the current channel
 post '/user/read' do
   read_channel_as_app_user(requested_channel)
   ''
 end
 
 # Sends the request body as a message, without marking the channel read.
+### Parameters
+# `channel_name`: String - Act on the channel with this name instead of the current channel
 post '/user/message' do
   message = { 'id' => unique_id, 'text' => request.body.read, 'attachments' => [] }
   post_message(message: message, channel_id: requested_channel['channel']['id'])
   ''
 end
 
-# Reacts to the last message of the channel.
+# Reacts to the last message of the channel that isn't deleted.
 ### Parameters
+# `channel_name`: String - Act on the channel with this name instead of the current channel
 # `type`: String - Reaction type. Default `like`
 post '/user/reaction' do
-  message = channel_visible_messages(cid: requested_channel['channel']['cid']).last
+  message = channel_visible_messages(cid: requested_channel['channel']['cid']).reverse.find { |msg| msg['deleted_at'].nil? }
   halt(400, { message: 'no message to react to' }.to_s) unless message
 
   create_reaction(type: params[:type] || 'like', message_id: message['id'])

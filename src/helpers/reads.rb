@@ -30,14 +30,11 @@ end
 
 # A new channel message is unread for every member except its author, whose
 # read state advances to the message itself, like on the real backend. Either way the
-# message clears a soft unread mark. Returns whether the app user cleared their own,
-# which the backend reports with `notification.soft_unread_cleared`.
+# message clears a soft unread mark.
 def track_message_read_states(channel_id:, message:)
-  cleared_by_app_user = false
   find_channel_by_id(channel_id)['read'].each do |read|
-    soft_unread = clear_soft_unread(read)
+    clear_soft_unread(read)
     if read['user']['id'] == message['user']['id']
-      cleared_by_app_user = true if soft_unread && read['user']['id'] == current_user['id']
       read['last_read'] = message['created_at']
       read['last_read_message_id'] = message['id']
       read['unread_messages'] = 0
@@ -45,7 +42,6 @@ def track_message_read_states(channel_id:, message:)
       read['unread_messages'] += 1
     end
   end
-  cleared_by_app_user
 end
 
 # The app user's unread counts, as the backend sends them on the events that carry them.
@@ -179,8 +175,13 @@ def soft_unread_channel_as_app_user(channel)
   )
 end
 
-# Sent when the app user's own message or reaction clears their soft unread mark.
-def broadcast_soft_unread_cleared(channel_id)
+# Clears the app user's soft unread mark after their own message, thread reply or reaction, or a
+# truncation. Like the backend, `notification.soft_unread_cleared` reports it only when there was
+# a mark, and goes out before the event of the action that cleared it.
+def clear_app_user_soft_unread(channel_id)
+  read = find_read_state(channel: find_channel_by_id(channel_id), user_id: current_user['id'])
+  return unless read && clear_soft_unread(read)
+
   broadcast_event(
     'type' => 'notification.soft_unread_cleared',
     'created_at' => unique_date,

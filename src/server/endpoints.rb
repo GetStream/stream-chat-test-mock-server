@@ -186,6 +186,7 @@ end
       soft_unread_channel_as_app_user(channel)
       return { duration: '7.11ms' }.to_s
     end
+    halt(400, { message: 'the mock server supports only message_id as the unread position' }.to_s) unless json['message_id']
 
     read = mark_channel_unread(channel: channel, user: current_user, message_id: json['message_id'])
     halt(400, { message: "message #{json['message_id']} not found" }.to_s) unless read
