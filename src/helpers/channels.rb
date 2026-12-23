@@ -326,7 +326,7 @@ def query_grouped_channels(groups:, limit:, sort: nil)
         'channels' => channels[offset, page_limit] || [],
         'next' => next_offset < channels.count ? next_offset.to_s : nil,
         'prev' => offset.positive? ? [offset - page_limit, 0].max.to_s : nil,
-        'unread_channels' => channels.count { |c| current_user_unread_messages(c) > 0 }
+        'unread_channels' => channels.count { |c| current_user_unread?(c) }
       }
     ]
   end
@@ -346,6 +346,11 @@ def truncate_channel(channel_id:, request_body:)
   channel['channel']['truncated_at'] = truncated_at
   channel['channel']['truncated_by'] = truncated_by
   channel['messages'] = []
+
+  # Truncating clears every member's soft unread mark. Clients keep theirs on `channel.truncated`
+  # and wait for the event of the clear.
+  clear_app_user_soft_unread(channel_id)
+  channel['read'].each { |read| clear_soft_unread(read) }
 
   # Prepare response
   response = Mocks.truncate

@@ -73,6 +73,7 @@ def create_reaction(type:, message_id:, user: current_user, delete: nil, delay: 
 
   response['message'] = message
   event_type = delete ? ReactionType.deleted : ReactionType.new
+  clear_app_user_soft_unread(message['cid'].split(':').last) if !delete && user['id'] == current_user['id']
 
   if params[:delay].to_i.positive?
     Thread.new do

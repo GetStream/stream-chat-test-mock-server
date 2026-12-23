@@ -159,21 +159,7 @@ end
     channel = find_channel_by_id(params[:channel_id])
     halt(400, { message: "channel #{params[:channel_id]} not found" }.to_s) unless channel
 
-    read = mark_channel_read(channel: channel, user: current_user)
-    broadcast_event(
-      'type' => 'notification.mark_read',
-      'created_at' => unique_date,
-      'cid' => channel['channel']['cid'],
-      'channel_type' => 'messaging',
-      'channel_id' => params[:channel_id],
-      'channel' => channel['channel'],
-      'user' => current_user,
-      'last_read_message_id' => read['last_read_message_id'],
-      'unread_messages' => 0,
-      **unread_counts
-    )
-    # Like the backend, message.read names the last read message too.
-    create_event(type: 'message.read', channel_id: params[:channel_id], last_read_message_id: read['last_read_message_id'])
+    read_channel_as_app_user(channel)
   end
 
   # Mark all channels read. The backend sends a single notification.mark_read
@@ -189,11 +175,18 @@ end
     { duration: '7.11ms' }.to_s
   end
 
-  # Mark channel unread from a message on
+  # Mark channel unread from a message on, or soft unread when the request names no position
   post "#{channels}/messaging/:channel_id/unread" do
-    json = JSON.parse(request.body.read)
+    body = request.body.read
+    json = body.empty? ? {} : JSON.parse(body)
     channel = find_channel_by_id(params[:channel_id])
     halt(400, { message: "channel #{params[:channel_id]} not found" }.to_s) unless channel
+
+    if json.values_at('message_id', 'message_timestamp', 'thread_id').none?
+      soft_unread_channel_as_app_user(channel)
+      return { duration: '7.11ms' }.to_s
+    end
+    halt(400, { message: 'the mock server supports only message_id as the unread position' }.to_s) unless json['message_id']
 
     read = mark_channel_unread(channel: channel, user: current_user, message_id: json['message_id'])
     halt(400, { message: "message #{json['message_id']} not found" }.to_s) unless read

@@ -237,6 +237,10 @@ def post_message(message:, channel_id:, skip_enrich_url: nil)
       MessageType.reply
     end
 
+  # A thread reply clears the mark too, also when it isn't shown in the channel. This goes before
+  # `mock_message`, which sends the update of the parent message.
+  clear_app_user_soft_unread(channel_id) if [MessageType.regular, MessageType.reply].include?(message_type)
+
   timestamp = unique_date
   response = is_giphy ? Mocks.giphy : Mocks.message
   template_message = response['message']
@@ -290,7 +294,10 @@ def create_giphy(request_body:, message_id:)
     message['command'] = 'giphy'
     message['text'] = ''
     message['html'] = ''
-    update_last_message_at(channel_id: message['cid'].split(':').last, message: message)
+    channel_id = message['cid'].split(':').last
+    # The preview didn't clear the mark: only the message that everyone sees does.
+    clear_app_user_soft_unread(channel_id)
+    update_last_message_at(channel_id: channel_id, message: message)
   elsif action == AttachmentActionType.shuffle
     # The backend answers with the ephemeral message, holding the next gif, and sends no event.
     # A response without a message reads as a cancelled preview in stream-chat-js v10.

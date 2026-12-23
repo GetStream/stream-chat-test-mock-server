@@ -240,6 +240,53 @@ post '/mute_channel' do
   ''
 end
 
+# The channel a server-side action is about: the one with the `channel_name` param, or the current one.
+def requested_channel
+  channel = params[:channel_name] ? find_channel_by_name(params[:channel_name]) : find_channel_by_id($current_channel_id)
+  halt(400, { message: 'channel not found' }.to_s) unless channel
+  channel
+end
+
+# The `/user` endpoints are the app user's actions on another device. The app under test only
+# receives their events.
+
+# Marks the channel unread without a message (soft unread).
+### Parameters
+# `channel_name`: String - Act on the channel with this name instead of the current channel
+post '/user/soft_unread' do
+  soft_unread_channel_as_app_user(requested_channel)
+  ''
+end
+
+# Marks the channel read.
+### Parameters
+# `channel_name`: String - Act on the channel with this name instead of the current channel
+post '/user/read' do
+  read_channel_as_app_user(requested_channel)
+  ''
+end
+
+# Sends the request body as a message, without marking the channel read.
+### Parameters
+# `channel_name`: String - Act on the channel with this name instead of the current channel
+post '/user/message' do
+  message = { 'id' => unique_id, 'text' => request.body.read, 'attachments' => [] }
+  post_message(message: message, channel_id: requested_channel['channel']['id'])
+  ''
+end
+
+# Reacts to the last message of the channel that isn't deleted.
+### Parameters
+# `channel_name`: String - Act on the channel with this name instead of the current channel
+# `type`: String - Reaction type. Default `like`
+post '/user/reaction' do
+  message = channel_visible_messages(cid: requested_channel['channel']['cid']).reverse.find { |msg| msg['deleted_at'].nil? }
+  halt(400, { message: 'no message to react to' }.to_s) unless message
+
+  create_reaction(type: params[:type] || 'like', message_id: message['id'])
+  ''
+end
+
 # Seeds a server-side reminder on the last message for the app user, so tests can
 # open the reminders screen without creating the reminder through the app.
 ### Parameters
