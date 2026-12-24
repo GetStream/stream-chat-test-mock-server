@@ -21,6 +21,7 @@ end
 # `image`: Integer - Pass this param if the message should contain images
 # `video`: Integer - Pass this param if the message should contain videos
 # `file`: Integer - Pass this param if the message should contain files
+# `voice`: Integer - Pass this param if the message should contain voice recordings
 # `action`: String - Pass this param if you need to update a message (available options: `pin`, `unpin`, `edit`, `delete`)
 # `hard_delete`: Boolean - Pass this param if you need to hard delete a message (requires: `action=delete`)
 # `delay`: Int - Pass this param if you need the ws to be delayed by the amount of seconds

@@ -147,6 +147,29 @@ post '/fail_uploads' do
   ''
 end
 
+# Makes every request to transcribe a message fail with a 400 until it is turned off.
+### Parameters
+# `fail`: Boolean - `false` turns the failure off. Default true
+post '/fail_transcriptions' do
+  $fail_transcriptions = params[:fail] != 'false'
+  ''
+end
+
+# Finishes the pending transcripts of the last message that has any: a transcript stays pending until
+# this is called. The request body is the text; an empty one is a recording without speech.
+### Parameters
+# `error`: String - Fail the transcripts with this error instead: too_large, unsupported_format or unavailable
+post '/finish_transcription' do
+  error = params[:error]
+  halt(400, { message: "unsupported error #{error}" }.to_s) unless error.nil? || TRANSCRIPT_ERRORS.include?(error)
+
+  message = $message_list.reverse.find { |msg| msg['deleted_at'].nil? && pending_recordings(msg).any? }
+  halt(400, { message: 'no pending transcript' }.to_s) unless message
+
+  finish_transcription(message: message, text: request.body.read, error: error)
+  ''
+end
+
 # Makes sections of POST /search/all fail with their own error, while the other sections load. When every
 # requested section fails, the whole request fails, like on the backend. Each call replaces the previous one.
 ### Parameters

@@ -30,6 +30,7 @@ def test_asset(type)
   assets = {
     'image' => 'https://raw.githubusercontent.com/GetStream/stream-chat-test-mock-server/main/src/assets/file.png',
     'video' => 'https://raw.githubusercontent.com/GetStream/stream-chat-test-mock-server/main/src/assets/video.mp4',
+    'voiceRecording' => 'https://raw.githubusercontent.com/GetStream/stream-chat-test-mock-server/main/src/assets/voice.aac',
     'file' => 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf'
   }
   assets[type]
