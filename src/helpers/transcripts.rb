@@ -13,7 +13,10 @@ end
 def transcribe_message(message_id:)
   message = find_message_by_id(message_id)
   halt(404, transcribe_error(code: 16, status: 404, message: "message with id #{message_id} doesn't exist")) unless message
-  halt(400, transcribe_error(code: 19, message: 'voice transcription is not enabled')) if $fail_transcriptions
+  if $fail_transcriptions
+    sleep($fail_transcriptions_delay) if $fail_transcriptions_delay.positive?
+    halt(400, transcribe_error(code: 19, message: 'voice transcription is not enabled'))
+  end
 
   recordings = voice_recordings(message)
   if recordings.empty? || !%w[regular reply].include?(message['type'].to_s)

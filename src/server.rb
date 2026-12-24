@@ -57,6 +57,7 @@ $health_check = Mocks.health_check.to_s
 $fail_messages = nil
 $fail_uploads = false
 $fail_transcriptions = false
+$fail_transcriptions_delay = 0
 # The sections of POST /search/all that fail, with their error code, set by /fail_search_all.
 $search_all_failures = {}
 $freeze_messages = nil

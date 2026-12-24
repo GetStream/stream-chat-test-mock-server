@@ -150,8 +150,10 @@ end
 # Makes every request to transcribe a message fail with a 400 until it is turned off.
 ### Parameters
 # `fail`: Boolean - `false` turns the failure off. Default true
+# `delay`: Integer - Seconds to hold each request before it fails, so a test can check the state in between. Default 0
 post '/fail_transcriptions' do
   $fail_transcriptions = params[:fail] != 'false'
+  $fail_transcriptions_delay = params[:delay].to_i
   ''
 end
 
