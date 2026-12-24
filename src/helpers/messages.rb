@@ -515,13 +515,26 @@ def mock_attachments(params)
     end
   end
 
+  params[:voice].to_i.times do |i|
+    attachments << {
+      'type' => 'voiceRecording',
+      'title' => "voiceRecording_#{i}",
+      'mime_type' => 'audio/aac',
+      'file_size' => 13_199,
+      'duration' => 3.0,
+      'waveform_data' => Array.new(100) { |sample| (sample % 10) / 10.0 },
+      # The recording is identified by its URL, so each one needs its own.
+      'asset_url' => "#{test_asset('voiceRecording')}?recording=#{unique_id}"
+    }
+  end
+
   attachments.map! { |a| v2_attachment(a) } if $api_version == :v2
   attachments.empty? ? nil : attachments
 end
 
 # v2 carries non-standard attachment fields as custom data.
 def v2_attachment(attachment)
-  custom_keys = ['file_size', 'mime_type']
+  custom_keys = ['file_size', 'mime_type', 'duration', 'waveform_data']
   attachment.except(*custom_keys).merge('custom' => attachment.slice(*custom_keys))
 end
 

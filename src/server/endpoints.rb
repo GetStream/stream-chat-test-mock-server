@@ -680,6 +680,11 @@ end
 end
 
 ['/messages', '/api/v2/chat/messages'].each do |messages|
+  # Transcribe the voice recordings of a message
+  post "#{messages}/:message_id/transcribe" do
+    transcribe_message(message_id: params[:message_id])
+  end
+
   # Show thread list
   get "#{messages}/:message_id/replies" do
     paginate_thread_list(params: params)

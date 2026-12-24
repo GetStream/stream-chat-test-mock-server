@@ -64,6 +64,7 @@ V2_DECLARED_KEYS = {
   attachment: %w[
     custom asset_url author_icon author_link author_name color fallback footer footer_icon image_url og_scrape_url
     original_height original_width pretext text thumb_url title title_link type actions fields giphy
+    voice_transcript
   ],
   scheduled_message: %w[
     id cid user message scheduled_at status failure_reason created_at updated_at channel
