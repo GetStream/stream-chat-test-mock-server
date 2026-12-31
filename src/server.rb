@@ -17,6 +17,7 @@ require_relative 'helpers/messages'
 require_relative 'helpers/members'
 require_relative 'helpers/reactions'
 require_relative 'helpers/channels'
+require_relative 'helpers/collections'
 require_relative 'helpers/reads'
 require_relative 'helpers/moderation'
 require_relative 'helpers/polls'
@@ -45,6 +46,7 @@ $sync_events = []
 $reminders = []
 reset_scheduled_messages
 $polls = []
+$collections = {}
 $user_mutes = []
 $channel_mutes = []
 $blocked_users = []

@@ -28,6 +28,8 @@ end
 # `thread_notification`: Boolean - Also send `notification.thread_message_new` for a thread reply
 # `system`: Boolean - Pass this param if it's a system message (e.g. posted by a server-side action)
 # `channel_name`: String - Send a new message to the channel with this name instead of the current channel
+# `collection_refs`: String - Comma-separated collection references (`name:id`) of a new or edited message. With `action=edit`,
+#                    leave it out to keep the current ones, or pass it empty to remove them
 
 post '/participant/message' do
   halt(400, { message: 'no current channel' }.to_s) unless find_channel_by_id($current_channel_id)
@@ -59,6 +61,7 @@ post '/participant/message' do
                        response['message']
                      end
   halt(400, { message: 'no message to update' }.to_s) if template_message.nil?
+  update_collection_refs(template_message, params[:collection_refs]&.split(','))
 
   # An update keeps the stored type (`reply` stays `reply` without `thread=true`); only a delete changes it.
   message_type = if params[:action] == 'delete'

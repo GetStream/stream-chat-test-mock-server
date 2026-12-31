@@ -41,6 +41,7 @@ post '/mock' do
   $reminders = []
   reset_scheduled_messages
   $polls = []
+  $collections = {}
   $user_mutes = []
   $channel_mutes = []
   $blocked_users = []
@@ -395,5 +396,22 @@ post '/create_scheduled_message' do
     content: scheduled_message_content(content),
     scheduled_at: round_send_at(Time.now.utc + offset, Time.now.utc).strftime(time_format)
   )
+  ''
+end
+
+# Creates a collection, or replaces the custom data of an existing one. The request body is the custom data as
+# JSON. No event is sent: the app under test gets the new data when it loads the message again.
+### Parameters
+# `ref`: String - Reference of the collection, as `name:id`
+post '/save_collection' do
+  save_collection(ref: params[:ref], custom: JSON.parse(request.body.read))
+  ''
+end
+
+# Deletes a collection. Messages keep the reference and get the collection as `notfound`. No event is sent.
+### Parameters
+# `ref`: String - Reference of the collection, as `name:id`
+post '/delete_collection' do
+  delete_collection(params[:ref])
   ''
 end
