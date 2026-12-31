@@ -157,6 +157,7 @@ def update_message(request_body:, params:, delete: false)
   message = find_message_by_id(params[:message_id])
 
   if json['message']
+    update_collection_refs(message, json['message']['collection_refs'])
     message['text'] = json['message']['text']
     message['html'] = json['message']['text'].to_html
     message['message_text_updated_at'] = timestamp
@@ -209,6 +210,7 @@ def create_message(request_body:, channel_id: nil)
   # channel query responses can never contain the same message id twice.
   halt(400, duplicate_message_error(message['id'])) if message['id'] && find_message_by_id(message['id'])
 
+  check_collection_refs(message['collection_refs'].to_a)
   post_message(message: message, channel_id: channel_id, skip_enrich_url: json['skip_enrich_url']).to_s
 end
 
@@ -245,6 +247,7 @@ def post_message(message:, channel_id:, skip_enrich_url: nil)
   response = is_giphy ? Mocks.giphy : Mocks.message
   template_message = response['message']
   attachments = is_giphy ? template_message['attachments'] : message['attachments'] || template_message['attachments']
+  set_collection_refs(template_message, message['collection_refs'])
 
   mocked_message = mock_message(
     template_message,
